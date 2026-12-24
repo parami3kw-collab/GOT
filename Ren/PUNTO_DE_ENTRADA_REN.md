@@ -2,6 +2,8 @@
 **Compatible con `CANON_REN.md` v1.0 y `PROMPT_MAESTRO_REN.md`**
 
 > El jugador elige **una** opción antes de empezar. La que no se elige, no existe. El punto de entrada manda **solo sobre el estado inicial del mundo**. Fechas relativas a **D0 = llegada de Robert a Invernalia**.
+>
+> **Los personajes de cada opción** están en `NPCS_REN.md`, y su §2 dice dónde está cada uno al empezar. Lo que aquí queda *(sin fijar)* tiene allí una propuesta marcada con ◇: el intermediario, quién paga y a quién (A, §6), el mercader, su carga y el caballero que escupe (B, §5 y §7), quién quiere algo más que un guardia (C, §6) y la gente de la aldea (D, §8). El jugador puede cambiarlas.
 
 ---
 

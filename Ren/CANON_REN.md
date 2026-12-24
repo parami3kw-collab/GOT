@@ -5,7 +5,8 @@
 > 1. **Lo ocurrido en la partida** (hechos ya narrados; Regla de Oro 7). Nada de lo de abajo lo revierte.
 > 2. **El Punto de Entrada elegido** (`PUNTO_DE_ENTRADA_REN.md`, opción A, B, C, D o E): manda **solo sobre el estado inicial del mundo**.
 > 3. **Este canon.** Dentro de él, **§10 (Verdades ocultas) manda sobre §2–9**.
-> 4. **Ficha HTML** (`ren_ficha.html`), que es solo un resumen visual.
+> 4. **Personajes del mundo** (`NPCS_REN.md`): cómo es cada NPC, qué quiere, qué esconde y qué ve en Ren.
+> 5. **Ficha HTML** (`ren_ficha.html`), que es solo un resumen visual.
 >
 > Las **reglas de comportamiento del simulador** (`PROMPT_MAESTRO_REN.md`: Reglas de Oro, Declaración de Control, Bloque de Contenido Adulto) quedan fuera de esta escala y nada las modifica.
 >
@@ -78,6 +79,8 @@ Lleva **dos katanas y una wakizashi**, siempre encima.
 
 ## 5. RELACIONES (estado al arrancar)
 
+*Cómo es cada uno, con su voz, sus secretos y sus límites: `NPCS_REN.md`. Allí hay propuestas (marcadas con ◇) para lo que aquí queda sin fijar.*
+
 ### Los que lo contratan
 - Señores menores, mercaderes y algún noble lo han contratado. **Lo usan y lo despiden.** Ninguno lo ha retenido *(quiénes: sin fijar; el simulador los fija la primera vez que importen)*.
 
@@ -139,4 +142,4 @@ Lleva **dos katanas y una wakizashi**, siempre encima.
 
 ---
 
-*Fin del canon. Continúa con: `PUNTO_DE_ENTRADA_REN.md`.*
+*Fin del canon. Continúa con: `NPCS_REN.md`.*

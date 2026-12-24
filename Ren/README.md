@@ -7,7 +7,8 @@ Partida propia de **Ren**, único personaje jugador.
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_REN.md`: las reglas del simulador y la Declaración de Control del PJ.
 2. `CANON_REN.md`: cronología, ficha, relaciones, verdades ocultas y quién sabe qué. Encaja con el canon de la serie.
-3. `PUNTO_DE_ENTRADA_REN.md`: elegir la opción A (el contrato), la B (el Camino Real), la C (el torneo de la Mano), la D (la guerra) o la E (la espada del Norte: sirve a Eddard Stark desde hace tres años).
+3. `NPCS_REN.md`: cómo es cada personaje del mundo (carácter, voz, objetivos, secretos, límites y qué ve en Ren), dónde está según la opción, y tablas de combate, lectura, precios y noticias. Los marcados con ◇ son propuestas nuevas que el jugador puede cambiar.
+4. `PUNTO_DE_ENTRADA_REN.md`: elegir la opción A (el contrato), la B (el Camino Real), la C (el torneo de la Mano), la D (la guerra) o la E (la espada del Norte: sirve a Eddard Stark desde hace tres años).
 
 ## Material de apoyo
 - `referencia_ren.webp`: rostro de Ren.

@@ -18,7 +18,7 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Eddard_Arryn/`](Eddard_Arryn/) | Eddard Arryn (primogénito y heredero de Jon Arryn) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Lancelot/`](Lancelot/) | Ser Lancelot (el Caballero Mudo, escudo juramentado de Cersei) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Rembi_Blackwood/`](Rembi_Blackwood/) | Ser Rembi Blackwood (la mejor espada de los Ríos, armado caballero por el Pez Negro) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
-| [`Ren/`](Ren/) | Ren Sakata (espada de alquiler de las islas del lejano este) | Prompt maestro, canon, puntos de entrada A–E, ficha, referencias y armas |
+| [`Ren/`](Ren/) | Ren Sakata (espada de alquiler de las islas del lejano este) | Prompt maestro, canon, personajes (NPCs), puntos de entrada A–E, ficha, referencias y armas |
 | [`Yanara/`](Yanara/) | Yanara (sacerdotisa roja de R'hllor que no cree que nadie sepa lo que quiere su dios) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencia |
 | [`Rina_Tyrell/`](Rina_Tyrell/) | Rina Tyrell (gemela de Loras, con su oso pardo Garritas) | Prompt maestro, canon, puntos de entrada A–E, ficha y referencias |
 | [`Jonas/`](Jonas/) | Jonas (hijo de un minero del Oeste, espada de alquiler con dos tigresas) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
