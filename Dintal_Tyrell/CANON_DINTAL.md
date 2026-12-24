@@ -57,9 +57,9 @@ La serie no fija la edad exacta de Margaery. Aquí se fija: **Margaery y Dintal 
 - Pasa agachándose por muchas puertas. Las sillas, las camas y las armaduras se hacen a su medida, o no le sirven.
 
 ### El peso (dato del simulador)
-- **120 kg** (unas 19 piedras). **Es un dato interno del simulador**, para calcular la física. Nadie en Westeros conoce la cifra: la gente lo calcula a ojo, y casi siempre le pone de más.
-- Para su altura es un peso **magro**: hueso largo y músculo, no masa. **La Montaña, más bajo, pesa muchísimo más** (en la serie, en torno a 180 kg). Gregor gana en masa, en empuje y en lo que cuesta derribarlo; Dintal, en alcance y en altura.
-- **Física de la serie:** el simulador usa estas cifras para lo que aguanta un caballo (con armadura a su medida y sus armas, Dintal pasa de 150 kg, de ahí el caballo de tiro), para el empuje y los agarres, para cómo cae y lo que cuesta levantarlo o moverlo, y para lo que cruje o cede bajo él (sillas, escaleras, tablas, barcas).
+- **140 kg** (unas 22 piedras). **Es un dato interno del simulador**, para calcular la física. Nadie en Westeros conoce la cifra: la gente lo calcula a ojo, y casi siempre le pone de más.
+- Para su altura es un peso **magro**: hueso largo y músculo, no masa. **La Montaña, más bajo, pesa mucho más** (en la serie, en torno a 180 kg). Gregor gana en masa, en empuje y en lo que cuesta derribarlo; Dintal, en alcance y en altura.
+- **Física de la serie:** el simulador usa estas cifras para lo que aguanta un caballo (con armadura a su medida y sus armas, Dintal pasa de 170 kg, de ahí el caballo de tiro), para el empuje y los agarres, para cómo cae y lo que cuesta levantarlo o moverlo, y para lo que cruje o cede bajo él (sillas, escaleras, tablas, barcas).
 
 ### El cuerpo (según el dibujo `referencia_dintal_cuerpo.webp`)
 - **Atlético y muy definido, sin grasa.** Hombros anchos y redondos; pecho ancho y marcado; abdomen con cada músculo dibujado; oblicuos y la línea de la cadera a la vista; cintura estrecha en proporción a los hombros, en forma de V. Brazos largos y fuertes, con el músculo marcado.
