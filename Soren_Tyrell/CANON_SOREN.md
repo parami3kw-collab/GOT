@@ -13,7 +13,7 @@
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
-> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Alari Karstark, Calder Stark, Cassia Nieve, Cyrril Lannister, Lucios Baratheon y Nora Lannister) **no existen** en esta partida. En particular, **ni Vlimir, ni Dintal, ni Rina existen**: aquí Margaery y Loras no tienen gemelos, y **el menor de los hijos de Mace es Soren**.
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Alari Karstark, Calder Stark, Cassia Nieve, Cyrril Lannister, Lucios Baratheon, Nora Lannister y Yuna Baelish) **no existen** en esta partida. En particular, **ni Vlimir, ni Dintal, ni Rina existen**: aquí Margaery y Loras no tienen gemelos, y **el menor de los hijos de Mace es Soren**.
 
 ---
 

@@ -15,7 +15,7 @@
 >
 > **Este canon NO contiene sucesos de ninguna sesión anterior.** Todo lo que aparece aquí es el estado del mundo **antes de que empiece la simulación** (~298 DC, antes de que el rey llegue a Invernalia). Lo que ocurra a partir de ahí lo decide la partida, no este documento. Si algo no está aquí, no ha pasado todavía. En "Quién lo sabe" se indica quién conoce cada dato al arrancar; nadie sabe más de lo indicado.
 >
-> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Alari Karstark, Soren Tyrell, Calder Stark, Cassia Nieve, Cyrril Lannister, Lucios Baratheon y Nora Lannister) **no existen** en esta partida.
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Alari Karstark, Soren Tyrell, Calder Stark, Cassia Nieve, Cyrril Lannister, Lucios Baratheon, Nora Lannister y Yuna Baelish) **no existen** en esta partida.
 
 ---
 

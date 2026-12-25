@@ -13,7 +13,7 @@
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
-> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Alari Karstark, Soren Tyrell, Calder Stark, Cassia Nieve, Cyrril Lannister, Lucios Baratheon y Nora Lannister) **no existen** en esta partida. En particular, **ni Lanly, ni Lucios, ni Argella existen**: el primogénito de Cersei es Joffrey, unos minutos mayor que su gemelo Steffon, y los hermanos de Robert son Stannis y Renly.
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Alari Karstark, Soren Tyrell, Calder Stark, Cassia Nieve, Cyrril Lannister, Lucios Baratheon, Nora Lannister y Yuna Baelish) **no existen** en esta partida. En particular, **ni Lanly, ni Lucios, ni Argella existen**: el primogénito de Cersei es Joffrey, unos minutos mayor que su gemelo Steffon, y los hermanos de Robert son Stannis y Renly.
 
 ---
 
