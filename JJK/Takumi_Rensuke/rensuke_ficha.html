@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Takumi Rensuke — Voz Prestada</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;800&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap');
+  :root {
+    --energia:#c9a552;
+    --tinta:#0e0d13; --tinta2:#17151f; --linea:#2d2a3a;
+    --papel:#e9e0c9; --papel2:#d6c9a6; --sello:#b3261e;
+    --claro:#ece9f2; --gris:#a29db3;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--tinta); color:var(--claro); font-family:'Zen Kaku Gothic New','Hiragino Sans','Noto Sans JP',system-ui,sans-serif; font-size:16px; line-height:1.7; }
+  h1, h2, .talisman, .frase { font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Noto Serif JP',Georgia,serif; }
+  .marco { max-width:920px; margin:0 auto; padding:0 1.1rem; }
+
+  header { border-bottom:1px solid var(--linea); padding:2.6rem 0 2.2rem;
+           background:radial-gradient(60rem 22rem at 18% 0%, color-mix(in srgb, var(--energia) 24%, transparent), transparent 70%); }
+  header .marco { display:flex; gap:2rem; align-items:center; }
+  .talisman { flex:none; writing-mode:vertical-rl; background:linear-gradient(var(--papel),var(--papel2)); color:#1b1712;
+              padding:1.1rem .75rem 3.4rem; font-size:2rem; font-weight:800; letter-spacing:.14em; line-height:1.1;
+              position:relative; min-height:15rem; box-shadow:0 10px 30px rgba(0,0,0,.5); }
+  .talisman::after { content:'呪'; position:absolute; left:50%; bottom:.8rem; transform:translateX(-50%); writing-mode:horizontal-tb;
+              width:1.9rem; height:1.9rem; display:grid; place-items:center; font-size:1.1rem; letter-spacing:0; color:var(--papel); background:var(--sello); }
+  h1 { font-size:clamp(2.1rem,6.5vw,3.8rem); font-weight:800; line-height:1.08; text-wrap:balance; }
+  .sub { color:var(--gris); margin-top:.5rem; }
+  .datos { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:1.2rem; list-style:none; }
+  .datos li { border:1px solid var(--linea); background:var(--tinta2); padding:.2rem .7rem; font-size:.9rem; }
+  .datos b { color:var(--energia); }
+
+  main.marco { padding-top:2.4rem; padding-bottom:4rem; display:grid; gap:2.6rem; }
+  h2 { font-size:1.35rem; font-weight:800; margin-bottom:1rem; padding-left:.8rem; border-left:4px solid var(--energia); line-height:1.3; }
+  .frase { font-size:1.35rem; line-height:1.6; text-align:center; text-wrap:balance; padding:0 1rem; }
+  .doble { display:grid; grid-template-columns:minmax(0,300px) minmax(0,1fr); gap:1.6rem; align-items:start; }
+  .retrato, .hueco { width:100%; border:1px solid var(--linea); display:block; }
+  .hueco { aspect-ratio:3/4; display:grid; place-items:center; color:var(--gris); font-size:.9rem; text-align:center; padding:1rem;
+           background:repeating-linear-gradient(135deg,var(--tinta2) 0 12px,transparent 12px 24px); }
+  table { width:100%; border-collapse:collapse; }
+  td, th { padding:.5rem .6rem .5rem 0; border-bottom:1px solid var(--linea); vertical-align:top; text-align:left; }
+  tr > :first-child { color:var(--gris); width:38%; font-weight:400; }
+  ul.lista { padding-left:1.1rem; } ul.lista li { margin-bottom:.4rem; }
+  em { color:var(--gris); }
+
+  .tecnica { border:1px solid color-mix(in srgb, var(--energia) 55%, var(--linea)); background:var(--tinta2); padding:1.5rem 1.4rem; }
+  .tecnica h2 { border:0; padding:0; margin-bottom:.2rem; font-size:1.7rem; }
+  .capas { list-style:none; display:grid; grid-template-columns:repeat(5,1fr); gap:.4rem; margin-top:1.3rem; }
+  .capas li { border-top:4px solid var(--linea); padding-top:.45rem; font-size:.88rem; line-height:1.3; color:var(--gris); }
+  .capas .si { border-color:var(--energia); color:var(--claro); font-weight:700; }
+  .reserva { display:inline-grid; grid-template-columns:repeat(5,1.5rem); gap:.25rem; vertical-align:middle; }
+  .reserva i { height:.75rem; background:var(--linea); } .reserva i.si { background:var(--energia); }
+
+  .minutos th { color:var(--energia); font-weight:700; border-bottom-color:var(--energia); }
+  .minutos td:not(:first-child), .minutos th:not(:first-child) { text-align:center; width:auto; padding-right:0; font-variant-numeric:tabular-nums; }
+  .minutos tr > :first-child { width:26%; color:var(--claro); font-weight:700; }
+  .minutos .no { color:#6f6a80; }
+  .precio { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--linea); border:1px solid var(--linea); }
+  .precio div { background:var(--tinta2); padding:1rem 1.1rem; } .precio b { display:block; font-size:1.1rem; } .precio p { color:var(--gris); font-size:.95rem; line-height:1.5; }
+
+  footer { border-top:1px solid var(--linea); color:var(--gris); font-size:.88rem; text-align:center; padding:1.4rem 1rem 2.4rem; }
+  @media (max-width:640px) {
+    header .marco { gap:1.1rem; align-items:flex-start; }
+    .talisman { font-size:1.4rem; min-height:11.5rem; padding:.9rem .5rem 3rem; }
+    .doble, .precio { grid-template-columns:1fr; }
+    .capas { grid-template-columns:1fr; } .capas li { border-top:0; border-left:4px solid var(--linea); padding:.1rem 0 .1rem .7rem; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="marco">
+    <div class="talisman" lang="ja">匠蓮介</div>
+    <div>
+      <h1>Takumi Rensuke</h1>
+      <p class="sub">Solo tiene voz cuando es otra</p>
+      <ul class="datos">
+        <li>Grado <b>3</b> oficial</li>
+        <li>Escuela de Tokio, primero</li>
+        <li>16 años en 2018</li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main class="marco">
+  <section class="doble">
+    <img class="retrato" src="referencia_rensuke.webp" alt="Rensuke: pelo negro larguísimo sobre la cara, labios rojos, jersey de cuello alto, abrigo largo verde casi negro, mitones y una katana lacada con herrajes dorados">
+    <div>
+      <h2>Identidad y aspecto</h2>
+      <table>
+        <tr><td>Apellido</td><td>Takumi, «artesano»</td></tr>
+        <tr><td>Nombre</td><td>Rensuke. Es nombre de chico</td></tr>
+        <tr><td>Pelo y ojos</td><td>Negro ceniza hasta más abajo del pecho. Ojos gris oscuro</td></tr>
+        <tr><td>Señas</td><td>Los labios rojos. El pelo le tapa los audífonos</td></tr>
+        <tr><td>Uniforme</td><td>Abrigo largo casi negro, cuello alto, mitones y un botón rojo en el puño</td></tr>
+        <tr><td>Arma</td><td>Katana de laca negra con hojas doradas</td></tr>
+        <tr><td>Habla con</td><td>Signos, móvil, libreta. Lee los labios de frente</td></tr>
+        <tr><td>Por qué es hechicera</td><td><em>Sin fijar. Lo decide el jugador</em></td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Lo que le quitaron</h2>
+    <div class="precio">
+      <div><b>La voz</b><p>Ni un sonido. Ni un grito.</p></div>
+      <div><b>El tacto</b><p>Ni contacto, ni dolor, ni frío. Las heridas las descubre mirando.</p></div>
+      <div><b>El oído</b><p>Con audífonos, sí. Con ruido, a trozos. Sin ellos, nada.</p></div>
+    </div>
+  </section>
+
+  <section class="tecnica">
+    <h2>Voz Prestada</h2>
+    <p class="sub" style="margin:0 0 1rem"><span lang="ja">声色呪法</span> · Kowairo Juhō</p>
+    <p>Dice una frase de un personaje de ficción y, durante un rato, tiene su tono, sus habilidades, sus sentidos, sus defectos y sus complementos.</p>
+    <table style="margin-top:1rem">
+      <tr><td>Se activa con</td><td>Energía en la garganta y la frase entera, en voz alta</td></tr>
+      <tr><td>Dura</td><td>De 5 a 30 minutos, según su reserva y a quién elija</td></tr>
+      <tr><td>No puede</td><td>Llevar dos papeles, dejar fuera los defectos, ser alguien real o alguien a quien no conoce</td></tr>
+      <tr><td>Cuesta</td><td>De uno a tres niveles de reserva. Al acabar, la garganta se cierra tanto como haya durado</td></tr>
+      <tr><td>Se rompe si</td><td>Hace algo que ese personaje no haría jamás</td></tr>
+    </table>
+    <ul class="capas">
+      <li class="si">Base</li>
+      <li>Extensión</li>
+      <li>Inversión</li>
+      <li>Técnica máxima</li>
+      <li>Dominio</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Minutos de cada papel, según la reserva</h2>
+    <table class="minutos">
+      <tr><th>Talla</th><th>Llena</th><th>Alta</th><th>Media</th><th>Baja</th></tr>
+      <tr><td>Persona</td><td>30</td><td>25</td><td>15</td><td>5</td></tr>
+      <tr><td>Leyenda</td><td>20</td><td>15</td><td>10</td><td class="no">no sale</td></tr>
+      <tr><td>Prodigio</td><td>12</td><td>8</td><td>5</td><td class="no">no sale</td></tr>
+      <tr><td>Coloso</td><td>5</td><td>5</td><td class="no">no sale</td><td class="no">no sale</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Capacidades</h2>
+    <table>
+      <tr><td>Reserva</td><td><span class="reserva" role="img" aria-label="4 de 5"><i class="si"></i><i class="si"></i><i class="si"></i><i class="si"></i><i></i></span></td></tr>
+      <tr><td>Control</td><td><span class="reserva" role="img" aria-label="3 de 5"><i class="si"></i><i class="si"></i><i class="si"></i><i></i><i></i></span></td></tr>
+      <tr><td>Katana</td><td>Buena. Es lo que tiene sin papel</td></tr>
+      <tr><td>Libros, cine, manga</td><td>Un archivo andante</td></tr>
+      <tr><td>Puntos flojos</td><td>Los audífonos, las heridas que no nota y el reloj</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Puntos de entrada</h2>
+    <table>
+      <tr><td>A · Escuela de Tokio, junio</td><td>«Contesta en voz alta»</td></tr>
+      <tr><td>B · Un estudio de doblaje, junio</td><td>«Sala 3»</td></tr>
+      <tr><td>C · Un cine de Kawasaki, septiembre</td><td>«Función de tarde»</td></tr>
+      <tr><td>D · Torneo de Intercambio, septiembre</td><td>«Lo que te quitaron»</td></tr>
+    </table>
+  </section>
+</main>
+<footer>Resumen visual de CANON_RENSUKE.md v1.0. Si hay diferencias, manda el canon.</footer>
+</body>
+</html>

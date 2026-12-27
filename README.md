@@ -5,6 +5,6 @@ Cada carpeta de primer nivel es un universo. Dentro, cada partida tiene su propi
 | Universo | Carpeta | Partidas |
 |---|---|---|
 | Juego de Tronos | [`GOT/`](GOT/) | 30 |
-| Jujutsu Kaisen | [`JJK/`](JJK/) | El sistema está montado; todavía no hay personajes |
+| Jujutsu Kaisen | [`JJK/`](JJK/) | 1 |
 
 El `README.md` de cada universo lista sus partidas. Las partidas de un universo no se mezclan con las de otro.

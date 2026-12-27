@@ -24,7 +24,7 @@ El sistema es común a todo el universo y cada personaje tiene su carpeta.
 
 | Carpeta | Personaje | Contenido |
 |---|---|---|
-| *(todavía ninguna)* | | |
+| [`Takumi_Rensuke/`](Takumi_Rensuke/) | Takumi Rensuke (la chica sin voz que toma prestada la de los personajes de ficción) | Canon, puntos de entrada A–D, ficha y referencia |
 
 ## En qué se diferencia de `GOT/`
 
