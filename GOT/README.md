@@ -34,5 +34,6 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Lucios_Baratheon/`](Lucios_Baratheon/) | Lucios Baratheon (gemelo moreno de Joffrey, hijo de otro padre) | Prompt maestro, canon, puntos de entrada A–D, ficha y referencias |
 | [`Nora_Lannister/`](Nora_Lannister/) | Nora Lannister (gemela muda de Tyrion, el músculo de los dos) | Prompt maestro, canon, puntos de entrada A–F, ficha y referencias |
 | [`Yuna_Baelish/`](Yuna_Baelish/) | Yuna Baelish (la hermana pequeña de Meñique, con una mamba verde y un artilugio en cada joya) | Prompt maestro, canon, puntos de entrada A–E, ficha, referencias y equipo |
+| [`Jianara_Greyjoy/`](Jianara_Greyjoy/) | Jianara Greyjoy (gemela de Theon, rehén de los Stark, la que aprendió a matar) | Prompt maestro, canon, puntos de entrada A–F, ficha y referencia |
 
 Dentro de cada carpeta, su `README.md` indica el orden en que hay que cargar los archivos en la IA.
