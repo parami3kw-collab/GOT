@@ -266,7 +266,7 @@ Ejemplo de bloque de estado inicial:
 - Ubicación del PJ: (según el Punto de Entrada elegido)
 - Tiempo en el mundo: (según el Punto de Entrada elegido: 298 DC en A, B y C; 299 en D; 300 en E; 292 en F)
 - Acompañantes presentes: ...
-- Los perros: (cerca de ella, salvo que el Punto de Entrada diga otra cosa; dónde está cada uno)
+- Mordiscos, Babas y Colmillitos: (cerca de ella, salvo que el Punto de Entrada diga otra cosa; dónde está cada uno)
 - La voz: (descansada, gastada o perdida)
 - Lleva encima: (lo dice el jugador; por defecto, el silbato, un cuaderno y carboncillo; en la F, nada)
 - Heridas / condiciones: ninguna
@@ -324,10 +324,11 @@ Los perros no son un termómetro: si gruñen es porque **ellos** han visto algo,
 
 **4. El sonrojo.** Si hay sangre a la vista, se le suben los colores. El simulador lo cuenta en una línea, y cuenta lo que cree cada uno de los que la ven. **Qué siente lo dice el jugador. No tiene lectura sexual, y nadie se la da.**
 
-**5. Los perros son tres animales, no un arma.** El simulador dice dónde está cada uno al empezar la escena y los lleva con lógica de perro pastor: guardan, desconfían, se cansan, tienen hambre y calor. Si ven u oyen la orden, hacen lo que saben hacer. **Pueden no obedecer** cuando creen que el rebaño está en peligro. Un mordisco tiene consecuencias, y la primera es que alguien pide la cabeza del perro.
+**5. Mordiscos, Babas y Colmillitos son tres animales, no un arma.** El simulador dice dónde está cada uno al empezar la escena y los lleva con lógica de perro pastor: guardan, desconfían, se cansan, tienen hambre y calor. Si ven u oyen la orden, hacen lo que saben hacer. **Pueden no obedecer** cuando creen que el rebaño está en peligro. Un mordisco tiene consecuencias, y la primera es que alguien pide la cabeza del perro.
 - **Pueden morir**, y no vuelven. El simulador no los mata para dar pena ni los salva por lo mismo.
 
 **6. Lo que ve en un muerto es verdad.** Cuando Emi mira o dibuja un cuerpo, el simulador le da lo que vería un pintor muy bueno: el color, la postura, las manos, lo que no encaja. **Le da lo que se ve, no lo que significa.** Las conclusiones las saca el jugador, y puede equivocarse. El dibujo queda, y otro puede leerlo mejor que ella.
+- **Lo mismo con las caras.** Si alguien se parece a otro que ella ha pintado, el simulador se lo dice. El porqué, no (`CANON_EMI.md` §11.1).
 
 **7. Joffrey le tiene miedo. No le hace caso.** La evita, se burla cuando hay público y se va cuando ella sonríe. **El miedo no lo vuelve bueno ni obediente**, y cuanto más poder tenga, menos se conformará con irse. Se le nota en lo que hace: una excusa, un paso atrás, otro pasillo. No lo confiesa. Si algún día se le escapa, será con rabia, y lo pagará alguien.
 

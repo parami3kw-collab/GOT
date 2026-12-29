@@ -21,7 +21,7 @@
 
 En la serie, Joffrey nace solo. **En esta partida nació con una hermana.**
 
-Emi es **casi la misma imagen que su madre**. Le cuesta hablar desde que nació, así que **sonríe**. Es dulce, es lista, la han mimado toda la vida y pinta mejor que los maestros que le han puesto. De pequeña quiso tres perros de la otra punta del mundo. Se los trajeron, los crio ella, y hoy son tres bestias que pesan como hombres y duermen a los pies de su cama.
+Emi es **casi la misma imagen que su madre**. Le cuesta hablar desde que nació, así que **sonríe**. Es dulce, es lista, la han mimado toda la vida y pinta mejor que los maestros que le han puesto. De pequeña quiso tres perros de la otra punta del mundo. Se los trajeron, los crio ella y les puso **Mordiscos, Babas y Colmillitos**. Hoy son tres bestias que pesan como hombres y duermen a los pies de su cama.
 
 A la corte le parece encantadora. **Su gemelo le tiene miedo.**
 
@@ -44,6 +44,7 @@ Se usan **edades de la serie**: **Joffrey y Emi ~16 en 298 DC**. Las fechas son 
 | ~293 | **El gato.** Joffrey le deja uno muerto en la mesa de pintar, para oírla gritar *(por defecto; ver §8)* |
 | Desde entonces | Lleva dos cuadernos. **Uno se puede enseñar** *(por defecto; ver §7)* |
 | ~296 | Pide pintar **las piedras de los ojos** para los muertos del Gran Septo. A todo el mundo le parece una devoción preciosa *(por defecto; ver §7.3)* |
+| ~297 | Pinta a **Jon Arryn, en vida**, y le regala el retrato a su padre *(fijado; la fecha, por defecto)* |
 | 298 | Muere Jon Arryn. **Empieza la simulación** (según el Punto de Entrada) |
 
 **Edades en 298 (serie):** **Emi y Joffrey ~16** · Myrcella ~11 · Tommen ~9 · Robb y Jon ~17 · Sansa 13 · Arya 11 · Bran 10 · **los perros ~6** · Robert, Cersei, Jaime, Tyrion, Tywin, Renly, Stannis: los de la serie.
@@ -112,15 +113,16 @@ Se usan **edades de la serie**: **Joffrey y Emi ~16 en 298 DC**. Las fechas son 
 - *(Si ha hecho daño a alguien a propósito: sin fijar; **por defecto, no**.)*
 - (El simulador **no** decide nada de esto en escena: describe cómo la ve el mundo. Ver Declaración de Control.)
 
-## 6. LOS TRES PERROS (según `referencia_perro_1.jpg`, `referencia_perro_2.jpg` y `referencia_perro_grande.jpg`)
+## 6. MORDISCOS, BABAS Y COLMILLITOS (según `referencia_perro_1.jpg`, `referencia_perro_2.jpg` y `referencia_perro_grande.jpg`)
 
 ### 6.1 Qué son
 - **Mastines de Lhazar** *(por defecto; lo más parecido en nuestro mundo es el **kangal turco**)*. Son perros de pastor de Lhazar, el país de los hombres cordero, al otro lado del mar dothraki. Allí los dejan de noche en el monte con el rebaño, sin pastor, y por la mañana están todas las ovejas. **En Poniente no hay otros.**
 - Pelo corto y espeso, color crema o arena. **Careta y orejas negras.** Cuello ancho, con la piel suelta, para que otro animal no encuentre dónde morder. Cola enroscada sobre el lomo.
 - **Unos seis años en 298: en la plenitud** *(fijado)*. De la misma camada *(por defecto)*.
-- **Dos son del tamaño que les toca** *(fijado)*: unos 80 cm a la cruz y 60 kg. Cada uno pesa más que ella.
-- **El tercero es bastante mayor de lo que da la raza** *(fijado)*: unos 95 cm y 90 kg *(por defecto)*. Tiene **un ojo ámbar y el otro blanco, ciego, con una cicatriz encima** *(según la imagen; quién o qué se lo hizo: sin fijar)*.
-- Machos los tres *(por defecto)*. *(Cómo se llaman: sin fijar. Lo decide el jugador.)*
+- **Se llaman Mordiscos, Babas y Colmillitos** *(fijado)*. Cuando les puso el nombre, ella tenía diez años y ellos, dientes de leche.
+- **Mordiscos y Babas son del tamaño que les toca** *(fijado; qué nombre es de cuál, por defecto)*: unos 80 cm a la cruz y 60 kg. Cada uno pesa más que ella. Son los de `referencia_perro_1.jpg` y `referencia_perro_2.jpg`.
+- **Colmillitos es bastante mayor de lo que da la raza** *(fijado)*: unos 95 cm y 90 kg *(por defecto)*. Es el de `referencia_perro_grande.jpg`. Tiene un ojo ámbar y otro blanco. **El blanco es de nacimiento** *(fijado)*, y ve igual con los dos *(por defecto)*. **La cicatriz se la hizo un jabalí que se puso pesado** *(fijado)*. Al jabalí le fue peor *(por defecto)*.
+- Machos los tres *(por defecto)*.
 - Como vienen de los hombres cordero, en la corte los llaman **«los corderos de la princesa»** *(por defecto)*.
 
 ### 6.2 Cómo los crio *(fijado)*
@@ -144,6 +146,7 @@ Se usan **edades de la serie**: **Joffrey y Emi ~16 en 298 DC**. Las fechas son 
 | Pueden | No pueden |
 |---|---|
 | Matar un lobo. Para eso los crían | Hacer lo mismo con un huargo adulto, salvo con mucha suerte |
+| Poder con un jabalí, entre los tres. Ya lo han hecho una vez | Salir sin un rasguño |
 | Entre los tres, derribar y matar a un hombre sin armadura | Ganarle a un caballero con armadura y espada. Lo tiran, lo estorban y dan tiempo, y **el acero los mata** como a cualquier perro |
 | Correr mucho, un rato | Seguir a un caballo todo el día, o aguantar el calor de la capital con ese pelo |
 | Oír a alguien al otro lado de una puerta | Saber si miente. Huelen el miedo y la sangre, no las intenciones |
@@ -156,12 +159,14 @@ Se usan **edades de la serie**: **Joffrey y Emi ~16 en 298 DC**. Las fechas son 
 ## 7. LO QUE PINTA
 
 ### 7.1 El cuaderno que enseña
-- Los perros, sobre todo. Myrcella y Tommen, que no se están quietos. Halcones, manos, los barcos del Aguasnegras.
+- **A su padre, de cuando era joven** *(fijado)*. Lo pinta mucho: el Robert del martillo, moreno y enorme, antes del vino. Ella nunca lo conoció así. Lo saca de un tapiz viejo, de lo que le contaba Jon Arryn y de Renly, que posa *(por defecto)*.
+- **A Jon Arryn, en vida** *(fijado)*. Ese retrato se lo regaló a su padre, y Robert lo tiene en su alcoba *(por defecto)*.
+- A los perros. A Myrcella y a Tommen, que no se están quietos. Halcones, manos, los barcos del Aguasnegras.
 - **Es muy buena** *(por defecto)*. Trabaja del natural, deprisa, y casi no corrige. Hay cuadros suyos colgados en la Fortaleza Roja.
 
 ### 7.2 El que no enseña
 - **Le gusta pintar cadáveres** *(fijado)*. Ha pintado **liebres destrozadas por sus perros**, tal como quedaron.
-- **Hasta ahora, animales** *(por defecto)*: muchas liebres, un ciervo de su padre, un caballo, el gato. **Personas, todavía no** *(por defecto; si ya lo ha hecho, que lo diga el jugador antes de empezar)*.
+- **Personas muertas, de momento, ninguna** *(fijado)*. Solo animales: muchas liebres, un ciervo de su padre, un caballo, el gato *(por defecto)*.
 - **No mata para pintar** *(por defecto)*. Caza liebres porque le gusta cazar. Lo otro viene después, cuando ya no se mueven.
 - Dibuja allí mismo, con carboncillo. El color lo pone en su cuarto, con la puerta cerrada y un perro echado delante. Al acabar, la liebre se la comen ellos, y no queda nada que explicar *(por defecto)*.
 - Cuando los termina, se los lleva Cersei. Le ha dicho que los quema *(por defecto; ver §11.5)*.
@@ -197,12 +202,20 @@ Se usan **edades de la serie**: **Joffrey y Emi ~16 en 298 DC**. Las fechas son 
 - **A Joffrey lo adora. En Emi se mira.** Es ella con dieciséis años, antes de Robert.
 - Le da todo lo que pide. Le elige los vestidos y **la peina ella misma**, casi todas las mañanas *(por defecto)*.
 - **Sabe lo que pinta** *(fijado)* **y la tapa.** No le ha preguntado nunca por qué. Le dijo que estaba muy bien pintado y, después, que no lo viera nadie *(por defecto)*.
+- Los cuadros que no soporta no son esos. **Son los de Robert joven**: ahí está el hombre con el que creyó que se casaba *(por defecto)*.
 - La quiere y le da miedo, y no siempre sabe cuál de las dos cosas está sintiendo (§11.2 y §11.3).
 
 ### Robert Baratheon — el padre
-- La quiere a su manera, **sobre todo de lejos. De cerca tiene la cara de su mujer.**
+- **Emi lo pinta mucho, y lo pinta joven** *(fijado; ver §7.1)*. *(Por qué: lo decide el jugador.)*
+- Robert no sabe qué decir cuando le da uno. Se ríe, le revuelve el pelo y manda colgarlo donde lo vea todo el mundo. **Después procura no pasar por delante** *(por defecto)*.
+- Es más blando con ella que con los otros tres, **sobre todo de lejos. De cerca tiene la cara de su mujer** *(por defecto)*.
 - Cuando bebe, dice que es **la única Lannister que le deja acabar una frase** *(por defecto)*.
 - **Los perros le encantan.** Les tira huesos desde la mesa y cuenta a quien quiera oírlo que los pagó él. La llevó una vez de caza. Los perros llegaron al ciervo primero, y no ha vuelto a invitarla *(por defecto)*.
+
+### Jon Arryn — la Mano
+- Crio a Robert, y se lo iba contando a Emi mientras ella dibujaba: cómo se reía, cómo peleaba, qué hacía con las manos cuando mentía *(por defecto)*.
+- **Emi le hizo un retrato en vida** *(fijado)*. Posó una tarde entera en un cuarto lleno de Roberts de veinte años, y se quedó mirándolos más rato del que hacía falta *(por defecto)*.
+- Cuando empieza la simulación, **acaba de morir**. *(En la opción F está vivo.)*
 
 ### Myrcella y Tommen — los hermanos pequeños
 - Se han criado revolcándose con los perros. Tommen ha dormido muchas siestas encima del grande *(por defecto)*.
@@ -221,7 +234,8 @@ Se usan **edades de la serie**: **Joffrey y Emi ~16 en 298 DC**. Las fechas son 
 - Dos cartas al año. En la última preguntaba **por qué la hija mayor del rey sigue sin prometer** *(por defecto)*.
 
 ### Renly y Stannis Baratheon — los tíos
-- **Renly** le alaba los vestidos y no se acerca a los perros. **Stannis** la mira como se mira una cuenta que no sale (§11.1).
+- **Renly** le alaba los vestidos, no se acerca a los perros y posa cuando toca pintar a Robert joven. Se le parece *(como en los libros)*, y dice que a él le queda mejor *(por defecto)*.
+- **Stannis** mira los retratos de Robert y después la mira a ella (§11.1).
 
 ### Sandor Clegane, el Perro
 - Escudo de Joffrey. **Se lleva mejor con los tres mastines que con nadie de la Fortaleza Roja** *(por defecto)*.
@@ -261,7 +275,7 @@ Se usan **edades de la serie**: **Joffrey y Emi ~16 en 298 DC**. Las fechas son 
 | Que le cuesta hablar | Público. Lejos de la corte se exagera: muda, o simple |
 | **Que es lista** | Tyrion, Myrcella y, cuando se acuerda, Cersei. Varys y Meñique lo sospechan |
 | Que caza liebres con tres mastines | Público |
-| Que pinta | La corte. Lo del primer cuaderno |
+| Que pinta, y que pinta a su padre de joven | La corte. Hay Roberts de veinte años por media Fortaleza Roja *(por defecto)* |
 | Que pinta las piedras para los muertos | La corte y la Fe. Lo tienen por piedad |
 | Que se sonroja con la sangre | Quien se haya fijado. **Creen que se marea.** Joffrey sabe que no; el Perro se lo figura |
 | **Que pinta cadáveres** | **Joffrey y Cersei. Nadie más** *(fijado)* |
@@ -287,19 +301,23 @@ Se usan **edades de la serie**: **Joffrey y Emi ~16 en 298 DC**. Las fechas son 
 | **Tywin, Tyrion** | Nada seguro *(rumores, como en la serie)* |
 | **Joffrey, Myrcella, Tommen y Emi** | **Nada** |
 
+- **La prueba la ha pintado ella sin saberlo** *(por defecto)*. En unas paredes está Robert con veinte años, moreno y de ojos azules, una vez y otra. En otras, sus hermanos, rubios. **Nunca los ha puesto juntos.** Quien lo haga no va a necesitar un libro de linajes.
+- **Gendry.** En la calle del Acero hay un aprendiz de herrero que es hijo de Robert y su vivo retrato, como en la serie. Emi no lo ha visto nunca. **El día que lo vea, conocerá esa cara mejor que nadie en la ciudad.** El simulador le dice lo que ve; el porqué, no.
+
 ### 11.2 Lo que pensó Cersei cuando la niña no lloró *(por defecto)*
 - En Poniente dicen que los hijos del incesto nacen marcados. **La niña abrió la boca, no salió nada, y Cersei creyó que era el castigo.** No se lo contó ni a Jaime.
 - Años después vio los dibujos y volvió a pensarlo. Con Joffrey echa la misma cuenta. En la serie acaba diciéndoselo a Tyrion, una vez, y de noche.
 
 ### 11.3 La profecía de Maggy la Rana
-- Maggy le dijo lo de la serie: *"El rey tendrá veinte hijos y tú tendrás tres. Oro serán sus coronas y oro sus mortajas."* **Cersei tiene cuatro hijos vivos.** Le sobra uno y no sabe cuál.
-- También le anunció a **otra, más joven y más hermosa**, que vendría a quitarle todo lo que ama. Cersei lleva media vida buscándole la cara a esa mujer. **Una mañana, peinando a Emi delante del espejo, se la encontró** *(por defecto)*. No ha vuelto a pensarlo, o eso se dice.
-- **Qué significa todo eso:** *(sin fijar)*. El simulador no elige por su cuenta.
+- **En esta partida, Maggy dice cuatro** *(fijado)*: *"El rey tendrá veinte hijos y tú tendrás cuatro. Oro serán sus coronas y oro sus mortajas."* Cersei tiene cuatro. **Emi entra en la cuenta**, con su corona y con su mortaja.
+- También le anunció a **otra, más joven y más hermosa**, que vendría a quitarle todo lo que ama, como en la serie. Cersei lleva media vida buscándole la cara a esa mujer. **Una mañana, peinando a Emi delante del espejo, se la encontró** *(por defecto)*.
+- Desde entonces Emi sale dos veces en la misma pesadilla: es una hija que va a perder y es la que puede quitárselo todo. **Hay mañanas en que Cersei no sabe a cuál de las dos está peinando** *(por defecto)*.
+- *(Qué corona le toca a Emi, y quién es la otra: sin fijar.)* El simulador no lo elige por su cuenta.
 - Nadie salvo Cersei conoce la profecía al arrancar.
 
 ### 11.4 Por qué sigue soltera *(por defecto)*
 - **Cersei ha rechazado cuatro peticiones** sin decírselo a nadie. Si Robert pregunta, la niña es delicada y la garganta no le aguantaría otro clima.
-- **La verdad es que un marido abriría los cuadernos.** Y que no piensa regalarle a ningún señor la cara que ella tuvo.
+- **La verdad es que un marido abriría los cuadernos.** También es que no piensa regalarle a ningún señor la cara que ella tuvo. Y que a la hija de un rey la casan para que acabe llevando una corona, y en la profecía lo que viene detrás es la mortaja.
 - Emi no sabe nada de esas cartas. Robert tampoco. El día que se entere querrá arreglarlo en una tarde.
 
 ### 11.5 El arcón *(por defecto)*
@@ -317,10 +335,10 @@ Se usan **edades de la serie**: **Joffrey y Emi ~16 en 298 DC**. Las fechas son 
 - *(Si reza, y a cuál de los Siete: sin fijar.)*
 
 ### 11.8 Lo que viene si nada lo cambia (serie)
-- **298:** Ned Stark es la Mano. En el Tridente mueren el hijo del carnicero y la loba de Sansa. Ned descubre lo de los hijos de Jaime. A Robert lo mata un jabalí, Joffrey es rey y Ned pierde la cabeza.
+- **298:** Ned Stark es la Mano. En el Tridente mueren el hijo del carnicero y la loba de Sansa. Ned descubre lo de los hijos de Jaime. A Robert lo mata un jabalí **en una cacería a la que ni Emi ni los perros están invitados** (§8). Joffrey es rey y Ned pierde la cabeza.
 - **299:** Tyrion llega de Mano y **manda a una princesa a Dorne**. En la serie es Myrcella, porque no hay otra. **Aquí hay dos.** Hay hambre y motines. Stannis ataca por el Aguasnegras.
 - **300:** Joffrey se casa con Margaery Tyrell y **muere envenenado en el banquete**. Poco después muere Tywin. Tommen es rey.
-- **301 en adelante:** la Fe se arma y encierra a Cersei. **Myrcella muere envenenada** al volver de Dorne. Arde el septo de Baelor, y Tommen no sobrevive a eso. En la serie, a Cersei no le queda ningún hijo.
+- **301 en adelante:** la Fe se arma y encierra a Cersei. **Myrcella muere envenenada** al volver de Dorne. Arde el septo de Baelor, y Tommen no sobrevive a eso. En la serie, a Cersei no le queda ninguno de los tres. **Aquí la bruja dijo cuatro.**
 - Los sucesos de la serie **ocurren si nada los cambia**. Que exista Emi ya cambia algunos cálculos. Cualquier cambio ramifica el canon (Regla de Oro 7).
 
 ---
