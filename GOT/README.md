@@ -37,5 +37,6 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Jianara_Greyjoy/`](Jianara_Greyjoy/) | Jianara Greyjoy (gemela de Theon, rehén de los Stark, la que aprendió a matar) | Prompt maestro, canon, puntos de entrada A–F, ficha y referencia |
 | [`Emi_Baratheon/`](Emi_Baratheon/) | Emi Baratheon (gemela de Joffrey, el retrato de Cersei, con tres mastines y una afición que conocen dos personas) | Prompt maestro, canon, puntos de entrada A–F, ficha y referencias |
 | [`Blare/`](Blare/) | Blare (la espada de Tywin, 1,97 m, su respuesta a la Montaña, traído a la fuerza del mar de hierba) | Prompt maestro, canon, puntos de entrada A–F, ficha, referencias y armas |
+| [`Alodia_Tyrell/`](Alodia_Tyrell/) | Alodia Tyrell (hermana menor de Loras y más alta que él, 1,86 m; no reconoce las caras y hace cinco cosas con la espada, mil veces) | Prompt maestro, canon, puntos de entrada A–F, ficha, referencia, espada y máscara |
 
 Dentro de cada carpeta, su `README.md` indica el orden en que hay que cargar los archivos en la IA.

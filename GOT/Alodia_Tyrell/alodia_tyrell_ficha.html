@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alodia Tyrell — La hermana menor de Loras</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
+  :root { --fondo:#0c120d; --panel:#141d15; --linea:#2d3d2e; --oro:#e3bd62; --oro2:#b08d46; --crema:#f1ecdf; --gris:#a6ae9c; --hoja:#5d8a55; --cobre:#b2603a; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--fondo); color:var(--crema); font-family:'EB Garamond',Georgia,serif; font-size:17px; line-height:1.7; }
+  header { background:var(--panel); border-bottom:1px solid var(--linea); padding:3rem 1rem 2.2rem; text-align:center; }
+  .eyebrow { font-family:'Cinzel',serif; font-size:.7rem; letter-spacing:.3em; color:var(--oro2); text-transform:uppercase; margin-bottom:1rem; }
+  h1 { font-family:'Cinzel',serif; font-size:clamp(2.3rem,7vw,4.4rem); font-weight:900; color:var(--oro); letter-spacing:.05em; line-height:1.05; }
+  .subtitulo { font-style:italic; color:var(--gris); margin-top:.5rem; }
+  .banda { background:var(--linea); border-block:1px solid var(--oro2); padding:.7rem 1rem; text-align:center; font-family:'Cinzel',serif; font-size:.78rem; letter-spacing:.18em; color:var(--crema); }
+  main { max-width:860px; margin:0 auto; padding:3rem 1rem 5rem; display:grid; gap:2.5rem; }
+  .bloque { background:var(--panel); border:1px solid var(--linea); border-left:3px solid var(--hoja); padding:1.8rem 1.4rem; min-width:0; }
+  .bloque.aviso { border-left-color:var(--cobre); }
+  .bloque-titulo { font-family:'Cinzel',serif; font-size:.74rem; letter-spacing:.24em; text-transform:uppercase; color:var(--oro2); margin-bottom:1.2rem; padding-bottom:.6rem; border-bottom:1px solid var(--linea); font-weight:600; }
+  .errata { text-align:center; padding:2.4rem 1rem; }
+  .palabra { font-family:'Cinzel',serif; font-weight:600; font-size:clamp(1.8rem,8vw,3.4rem); letter-spacing:.32em; margin-right:-.32em; line-height:1.25; }
+  .palabra.mal { color:var(--gris); text-decoration:line-through; text-decoration-color:var(--cobre); text-decoration-thickness:2px; }
+  .palabra.bien { color:var(--oro); font-weight:900; }
+  .errata p { font-style:italic; color:var(--gris); margin-top:1rem; }
+  .retrato { display:block; width:100%; max-width:440px; height:auto; margin:0 auto; border:1px solid var(--oro2); background:#fafafa; }
+  .piezas { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:1.3rem; }
+  .piezas figure { min-width:0; }
+  .piezas img { display:block; width:100%; aspect-ratio:1; object-fit:cover; border:1px solid var(--linea); }
+  .piezas figcaption { font-size:.92rem; font-style:italic; color:var(--gris); text-align:center; padding-top:.45rem; line-height:1.4; }
+  .cinco { list-style:none; padding:0; display:grid; grid-template-columns:repeat(5,1fr); gap:.6rem; margin-bottom:1.2rem; }
+  .cinco li { margin:0; border:1px solid var(--linea); padding:.8rem .4rem; text-align:center; line-height:1.3; font-size:.98rem; }
+  table { width:100%; border-collapse:collapse; font-size:.98rem; }
+  td, th { padding:.45rem .5rem; border-bottom:1px solid var(--linea); vertical-align:top; text-align:left; }
+  th { font-family:'Cinzel',serif; font-size:.7rem; letter-spacing:.12em; color:var(--oro2); }
+  td:first-child { color:var(--oro); width:34%; }
+  .opciones td:first-child { width:2.2rem; }
+  ul { padding-left:1.2rem; } li { margin-bottom:.4rem; }
+  em { color:var(--gris); }
+  footer { text-align:center; color:var(--gris); font-size:.88rem; padding:0 1rem 3rem; }
+  @media (max-width:560px) { .piezas { grid-template-columns:1fr; } .cinco { grid-template-columns:1fr; } .cinco li { padding:.5rem; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Casa Tyrell · Altojardín · «Crecer fuertes»</div>
+  <h1>Alodia Tyrell</h1>
+  <p class="subtitulo">La hermana menor de Loras · La Espaldera</p>
+</header>
+<div class="banda">1,86 m · ~17 años en 298 DC · Más alta que Loras</div>
+<main>
+  <section class="bloque errata" aria-label="Quiso escribir rosa y puso osar">
+    <div class="palabra mal">ROSA</div>
+    <div class="palabra bien">OSAR</div>
+    <p>La primera palabra que le salió mal. Es el nombre de su espada (la palabra, por defecto).</p>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Identidad y apariencia</div>
+    <img class="retrato" src="referencia_alodia.jpg" alt="Alodia: pelo castaño rojizo revuelto por el viento, ojos verdes, capucha blanca, manto de plumas blancas, hombrera de acero y oro, túnica verde y una espada en la mano. Arriba, su emblema: una rosa verde sobre campo de oro">
+    <table style="margin-top:1.4rem">
+      <tr><td>Padres</td><td>Mace Tyrell y Alerie Hightower</td></tr>
+      <tr><td>Hermanos</td><td>Willas, Garlan, Margaery y Loras. Ella es la menor</td></tr>
+      <tr><td>Edad</td><td>~17 años <em>(por defecto)</em></td></tr>
+      <tr><td>Cabello y ojos</td><td>Castaño rojizo. Verdes, tirando a avellana</td></tr>
+      <tr><td>Emblema</td><td>Rosa verde sobre oro, al revés que su casa</td></tr>
+      <tr><td>En el cinto</td><td>Frasquitos. Parecen venenos. Es zumo de limón y vinagre <em>(por defecto)</em></td></tr>
+      <tr><td>Le gusta</td><td>Lo ácido</td></tr>
+      <tr><td>El chiste de la familia</td><td>Que Loras es el pequeño</td></tr>
+    </table>
+  </section>
+  <section class="bloque aviso">
+    <div class="bloque-titulo">Las caras y las letras</div>
+    <ul>
+      <li><b>Olvida los rostros.</b> Aparta la vista y la cara se le va. La siguiente vez es una cara nueva.</li>
+      <li><b>Reconoce por todo lo demás:</b> la voz, el paso, las manos, la ropa, el blasón <em>(por defecto)</em>. Un disfraz de cara no la engaña. Una capa prestada, sí.</li>
+      <li>Su madre lleva <b>dos cascabeles de plata</b> desde que Alodia, con cuatro años, se fue de la mano de otra señora <em>(por defecto)</em>.</li>
+      <li><b>Las letras se le cambian de sitio.</b> Es volátil con eso.</li>
+      <li>Fuera de casa la toman por soberbia. <b>Casi nadie sabe por qué no saluda.</b></li>
+    </ul>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Las cinco cosas</div>
+    <ol class="cinco">
+      <li>El tajo</li><li>El revés</li><li>La estocada</li><li>El paso adelante</li><li>Volver a la guardia</li>
+    </ol>
+    <ul>
+      <li><b>Mil veces cada mañana.</b> No hay sexta <em>(las cinco, por defecto)</em>.</li>
+      <li>Nació con los huesos, los músculos y los tendones <b>más fuertes, resistentes y flexibles</b> de lo normal. No es magia.</li>
+      <li>Se la ve venir. Eso no ayuda a pararla: <b>quien para el golpe, pierde; quien se aparta tiene una oportunidad</b>.</li>
+    </ul>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Lo que lleva encima</div>
+    <div class="piezas">
+      <figure><img src="arma_espada.jpg" alt="Espada recta con acanaladura ancha, puño de cuero color miel y vaina de cuero dorado con un dibujo de zarcillos repetido"><figcaption>Osar. Todos creen que la llamó así por valiente</figcaption></figure>
+      <figure><img src="mascara.jpg" alt="Media máscara dorada hecha de pétalos superpuestos, con una flor abierta en la frente"><figcaption>La máscara. Con ella puesta, preguntar «¿y vos quién sois?» es un juego</figcaption></figure>
+    </div>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Habilidades</div>
+    <table>
+      <tr><th>Área</th><th>Nivel (por defecto)</th></tr>
+      <tr><td>Fuerza y aguante</td><td>Excepcionales</td></tr>
+      <tr><td>Espada, lo básico</td><td>Excepcional</td></tr>
+      <tr><td>Espada, lo demás</td><td>Baja</td></tr>
+      <tr><td>Reconocer un andar</td><td>Excepcional</td></tr>
+      <tr><td>Memoria de oído</td><td>Muy alta: linajes, blasones, canciones</td></tr>
+      <tr><td>Corte</td><td>Media con Margaery a su lado. Baja sin ella</td></tr>
+      <tr><td>Leer y escribir</td><td>Muy baja</td></tr>
+      <tr><td>Reconocer una cara</td><td><b>Ninguna</b></td></tr>
+    </table>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Puntos de entrada</div>
+    <table class="opciones">
+      <tr><td>A</td><td>¿Y vos quién sois? (el escudero vuelve a Altojardín, 298)</td></tr>
+      <tr><td>B</td><td>De espaldas (el torneo de la Mano, 298)</td></tr>
+      <tr><td>C</td><td>La testigo (campamento de Renly, 299)</td></tr>
+      <tr><td>D</td><td>Las manos (la boda de Joffrey, 300)</td></tr>
+      <tr><td>E</td><td>Cersei no ha venido (Gran Septo de Baelor, ~302)</td></tr>
+      <tr><td>F</td><td>Osar (Altojardín, ~292, con once años)</td></tr>
+    </table>
+  </section>
+</main>
+<footer>Resumen visual de CANON_ALODIA.md v1.0. Si hay diferencias, manda el canon.</footer>
+</body>
+</html>
