@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blare — La respuesta a la Montaña</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
+  :root { --fondo:#0c0a08; --carbon:#17120e; --plomo:#3a2b20; --cobre:#e0a065; --cobre2:#b87a45; --crema:#f1e7d6; --gris:#b0a18e; --hierba:#7f9f78; --sangre:#a8452f; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--fondo); color:var(--crema); font-family:'EB Garamond',Georgia,serif; font-size:17px; line-height:1.75; }
+  header { background:var(--carbon); border-bottom:1px solid var(--plomo); padding:3rem 1rem 2.2rem; text-align:center; }
+  .eyebrow { font-family:'Cinzel',serif; font-size:.7rem; letter-spacing:.32em; color:var(--cobre2); text-transform:uppercase; margin-bottom:1rem; }
+  h1 { font-family:'Cinzel',serif; font-size:clamp(2.8rem,9vw,5rem); font-weight:900; color:var(--cobre); letter-spacing:.1em; line-height:1.05; }
+  .subtitulo { font-style:italic; color:var(--gris); margin-top:.5rem; }
+  .banda { background:var(--plomo); border-block:1px solid var(--cobre2); padding:.7rem 1rem; text-align:center; font-family:'Cinzel',serif; font-size:.78rem; letter-spacing:.22em; color:var(--crema); }
+  main { max-width:860px; margin:0 auto; padding:3rem 1rem 5rem; display:grid; gap:2.5rem; }
+  .bloque { background:var(--carbon); border:1px solid var(--plomo); border-left:3px solid var(--cobre2); padding:1.8rem 1.4rem; min-width:0; }
+  .bloque.hierba { border-left-color:var(--hierba); }
+  .bloque.trato { border-left-color:var(--sangre); }
+  .bloque-titulo { font-family:'Cinzel',serif; font-size:.72rem; letter-spacing:.28em; text-transform:uppercase; color:var(--cobre2); margin-bottom:1.2rem; padding-bottom:.6rem; border-bottom:1px solid var(--plomo); }
+  .retrato { display:block; width:100%; max-width:360px; margin:0 auto; border:1px solid var(--cobre2); background:#fff; }
+  .retrato.ancho { max-width:440px; }
+  .asta { display:block; width:100%; height:auto; }
+  .pie { font-size:.95rem; color:var(--gris); margin-top:.8rem; }
+  .pie b { color:var(--crema); }
+  .armas { display:grid; grid-template-columns:1fr 1fr; gap:1.4rem 1rem; }
+  .armas figure { min-width:0; }
+  .armas .marco { display:flex; align-items:center; justify-content:center; height:340px; background:#0a0a0c; border:1px solid var(--plomo); }
+  .armas .marco img { display:block; max-width:100%; max-height:100%; }
+  .armas .larga { grid-column:1 / -1; }
+  .tira { position:relative; width:100%; overflow:hidden; background:#000; border:1px solid var(--plomo); }
+  .tira img { position:absolute; left:50%; top:50%; max-width:none; max-height:none; }
+  .tira.lanza { aspect-ratio:1200 / 130; }
+  .tira.lanza img { width:52.5%; transform:translate(-50%,-50%) rotate(-90deg); }
+  .tira.arco { aspect-ratio:1308 / 330; }
+  .tira.arco img { width:56.27%; top:40.3%; transform:translate(-50%,-50%) rotate(90deg); }
+  .armas figcaption { font-size:.95rem; line-height:1.5; padding-top:.55rem; }
+  .armas figcaption b { color:var(--cobre); }
+  table { width:100%; border-collapse:collapse; font-size:.95rem; }
+  td, th { padding:.45rem .5rem; border-bottom:1px solid var(--plomo); vertical-align:top; text-align:left; }
+  th { font-family:'Cinzel',serif; font-size:.7rem; letter-spacing:.15em; color:var(--cobre2); }
+  td:first-child { color:var(--cobre); white-space:nowrap; }
+  .medidos td:first-child { white-space:normal; width:22%; }
+  .medidos td:nth-child(2), .medidos th:nth-child(2) { width:39%; }
+  ul { padding-left:1.2rem; } li { margin-bottom:.4rem; }
+  em { color:var(--gris); }
+  footer { text-align:center; color:var(--gris); font-size:.85rem; padding:0 1rem 3rem; }
+  .lema { text-align:center; font-style:italic; font-size:1.25rem; line-height:1.6; }
+  .lema b { display:block; font-style:normal; font-size:1.05rem; color:var(--cobre); font-weight:500; margin-top:.6rem; }
+  @media (max-width:520px) { .armas { grid-template-columns:1fr; } .armas .marco { height:auto; max-height:420px; padding:.4rem; } .armas .marco img { max-height:400px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">El mar de hierba · Roca Casterly</div>
+  <h1>Blare</h1>
+  <p class="subtitulo">La respuesta de Tywin Lannister a la Montaña</p>
+</header>
+<div class="banda">1,97 m · 26 años en 298 DC · Le quedan 19 lunas</div>
+<main>
+  <section class="bloque trato">
+    <p class="lema">Si Gregor no contesta, o si toca lo que no debe,<br>está Blare.<b>Y lo mismo con Blare.</b></p>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Identidad &amp; Apariencia</div>
+    <img class="retrato" src="referencia_blare.jpg" alt="Blare: piel muy oscura, rastas negras con cuentas de cobre, ojos castaño claro, un aro de cobre en la oreja izquierda y gesto serio">
+    <table style="margin-top:1.4rem">
+      <tr><td>Nombre</td><td>Blare, sin apellido</td></tr>
+      <tr><td>Origen</td><td>El mar de hierba</td></tr>
+      <tr><td>Edad</td><td>26 años (nació hacia 272 DC)</td></tr>
+      <tr><td>Altura</td><td>1,97 m</td></tr>
+      <tr><td>Cabello</td><td>Negro, en rastas largas, con cuentas de cobre</td></tr>
+      <tr><td>Ojos</td><td>Castaño claro, casi ámbar</td></tr>
+      <tr><td>Señas</td><td>Un lunar bajo la comisura izquierda. El cuello, siempre tapado <em>(por defecto)</em></td></tr>
+      <tr><td>Oficio</td><td>Espada de Tywin Lannister. No ha jurado nada: tiene un trato</td></tr>
+    </table>
+  </section>
+  <section class="bloque trato">
+    <div class="bloque-titulo">El trato</div>
+    <ul>
+      <li>Tywin buscaba <b>una respuesta a Gregor Clegane</b>. Ahora tiene dos hombres grandes, y uno, además, <b>es muy bueno</b>.</li>
+      <li>La regla vale en las dos direcciones: contestar cuando llama y no tocar lo que no es suyo. Quien falle se las ve con el otro.</li>
+      <li><b>No han peleado nunca.</b> Tywin no deja que nadie los compare <em>(por defecto)</em>.</li>
+      <li>El precio: <b>a los veintiocho, Tywin lo devuelve al mar de hierba.</b></li>
+      <li>Gregor no sabe que hay una fecha <em>(por defecto)</em>.</li>
+      <li><em>Qué contestó Blare cuando Tywin le preguntó si podría matar a la Montaña: sin fijar. Lo decide el jugador.</em></li>
+    </ul>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Las muescas</div>
+    <svg class="asta" viewBox="0 0 740 64" role="img" aria-label="El asta de la lanza: 125 muescas hechas y 19 por hacer">
+      <defs>
+        <pattern id="a" width="10" height="26" patternUnits="userSpaceOnUse" patternTransform="translate(10 6)"><path d="M1.5 1 L8 25" stroke="#140d08" stroke-width="3" fill="none"/></pattern>
+        <pattern id="b" width="10" height="26" patternUnits="userSpaceOnUse" patternTransform="translate(10 32)"><path d="M8 1 L1.5 25" stroke="#140d08" stroke-width="3" fill="none"/></pattern>
+        <pattern id="c" width="10" height="26" patternUnits="userSpaceOnUse" patternTransform="translate(10 6)"><path d="M1.5 1 L8 25" stroke="#f1e7d6" stroke-opacity=".28" stroke-width="1" fill="none"/></pattern>
+        <pattern id="d" width="10" height="26" patternUnits="userSpaceOnUse" patternTransform="translate(10 32)"><path d="M8 1 L1.5 25" stroke="#f1e7d6" stroke-opacity=".28" stroke-width="1" fill="none"/></pattern>
+      </defs>
+      <rect x="0" y="4" width="740" height="56" rx="6" fill="#8a6040"/>
+      <rect x="10" y="6" width="630" height="26" fill="url(#a)"/>
+      <rect x="10" y="32" width="620" height="26" fill="url(#b)"/>
+      <rect x="640" y="6" width="90" height="26" fill="url(#c)"/>
+      <rect x="630" y="32" width="100" height="26" fill="url(#d)"/>
+    </svg>
+    <p class="pie">Una por luna desde que se lo llevaron <em>(por defecto)</em>. <b>125 hechas</b>, sesenta y tres en un lado y sesenta y dos en el otro. <b>Faltan 19</b> para los veintiocho. En la Roca todo el mundo cree que son muertos.</p>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Los dos, medidos</div>
+    <table class="medidos">
+      <tr><th></th><th>Blare</th><th>Gregor</th></tr>
+      <tr><td>Altura</td><td>1,97 m</td><td>Unos 2,06 m</td></tr>
+      <tr><td>Peso</td><td>Unos 105 kg <em>(por defecto)</em></td><td>Unos 180 kg</td></tr>
+      <tr><td>Va cubierto de</td><td>Cuero y latón, del pecho para arriba</td><td>Placas enteras</td></tr>
+      <tr><td>A favor</td><td>Alcance, pies y cabeza fría</td><td>Fuerza. Sigue de pie cuando otro ya estaría muerto</td></tr>
+      <tr><td>En contra</td><td>Un golpe bien dado y se acabó</td><td>Se enfada, y entonces deja de pensar</td></tr>
+    </table>
+    <p class="pie">Quién ganaría no está escrito, y no lo sabe nadie.</p>
+  </section>
+  <section class="bloque hierba">
+    <div class="bloque-titulo">De dónde viene</div>
+    <ul>
+      <li>Se lo llevaron <b>a la fuerza, con dieciséis años</b>. Había dado el estirón, y la hierba ya no lo tapaba <em>(por defecto)</em>.</li>
+      <li>Dos años al remo en una galera, con una argolla al cuello <em>(por defecto)</em>.</li>
+      <li><b>Con dieciocho se soltó y acabó en Poniente.</b> Después, espada de alquiler.</li>
+      <li>Es de <b>los Hombres Altos</b>, el pueblo que vivía en la hierba antes que los dothrakis. Los maestres escriben que allí ya no queda nadie <em>(por defecto)</em>.</li>
+      <li><b>Sabe leer</b>, y solo lo sabe Tyrion. Los demás dan por hecho que no <em>(por defecto)</em>.</li>
+      <li><em>A quién dejó allí, qué piensa de trabajar para Tywin y si alguna vez se le ha ocurrido quedarse: sin fijar. Lo decide el jugador.</em></li>
+    </ul>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">La armadura &amp; la máscara</div>
+    <img class="retrato ancho" src="referencia_blare_armadura.jpg" alt="Blare con armadura de cuero labrado y latón, hombreras de láminas, collar ancho con conchas, el torso descubierto y una máscara de madera pintada con los ojos entornados">
+    <ul style="margin-top:1.4rem">
+      <li><b>La máscara es de madera</b> y parece la cara de alguien dormido. Se la pone para pelear <em>(por defecto)</em>.</li>
+      <li><em>De quién es la cara: sin fijar. Lo decide el jugador.</em></li>
+      <li>La armadura es para pelear a pie contra jinetes: cubre de lo que cae de arriba. <b>El vientre va al aire.</b></li>
+    </ul>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Lo que lleva encima</div>
+    <div class="armas">
+      <figure class="larga"><div class="tira lanza"><img src="arma_lanza.jpg" alt="Lanza muy larga con hoja en media luna, la mitad de arriba clara con esmalte verde y la de abajo de madera oscura llena de muescas"></div><figcaption><b>La lanza.</b> Engancha, tira y corta: está hecha para bajar jinetes. La mitad de abajo es su remo <em>(por defecto)</em></figcaption></figure>
+      <figure class="larga"><div class="tira arco"><img src="arma_arco.jpg" alt="Arco oscuro con un segundo arco más corto montado delante, atados con cordones"></div><figcaption><b>El arco.</b> Lleva otro más corto montado delante. Casi nadie más puede tensarlo <em>(por defecto)</em></figcaption></figure>
+      <figure><div class="marco"><img src="arma_cuchillos.jpg" alt="Dos cuchillos enfrentados de hoja ancha, con el mango en medio aro forrado de cuerda"></div><figcaption><b>Los cuchillos.</b> Uno frente al otro forman una argolla. Era la suya <em>(por defecto)</em></figcaption></figure>
+      <figure><div class="marco"><img src="arma_garra.jpg" alt="Guantelete derecho de escamas de cobre sobre cuero grueso, con una uña en cada dedo"></div><figcaption><b>La garra.</b> De cobre, para la mano derecha. Se la mandó un herrero que ya no puede cerrar la suya <em>(por defecto)</em></figcaption></figure>
+    </div>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Habilidades</div>
+    <table>
+      <tr><th>Área</th><th>Nivel (por defecto)</th></tr>
+      <tr><td>La lanza</td><td>Excepcional</td></tr>
+      <tr><td>Pies y distancia</td><td>Muy alta, y más con ese tamaño</td></tr>
+      <tr><td>Cuchillos y garra</td><td>Muy alta</td></tr>
+      <tr><td>Arco</td><td>Muy alta, a pie</td></tr>
+      <tr><td>Fuerza</td><td>Muy alta. Gregor tiene más</td></tr>
+      <tr><td>Esperar</td><td>Excepcional: tardó dos años en gastar un remache</td></tr>
+      <tr><td>A caballo</td><td>Baja: los suyos no tienen</td></tr>
+      <tr><td>La corte</td><td>Baja</td></tr>
+    </table>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Puntos de entrada</div>
+    <table>
+      <tr><td>A</td><td>No contesta (Roca Casterly, 298)</td></tr>
+      <tr><td>B</td><td>Delante de todos (el torneo de la Mano, 298)</td></tr>
+      <tr><td>C</td><td>La octava aldea (Tierras de los Ríos, 298)</td></tr>
+      <tr><td>D</td><td>La otra mitad (Harrenhal, 299)</td></tr>
+      <tr><td>E</td><td>Ciento cuarenta y cuatro (Desembarco del Rey, 300)</td></tr>
+      <tr><td>F</td><td>El remache (una galera, ~290, con dieciocho años)</td></tr>
+    </table>
+  </section>
+</main>
+<footer>Resumen visual de CANON_BLARE.md v1.0. Si hay diferencias, manda el canon.</footer>
+</body>
+</html>
