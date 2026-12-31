@@ -25,6 +25,7 @@ El sistema es común a todo el universo y cada personaje tiene su carpeta.
 | Carpeta | Personaje | Contenido |
 |---|---|---|
 | [`Takumi_Rensuke/`](Takumi_Rensuke/) | Takumi Rensuke (la chica sin voz que toma prestada la de los personajes de ficción) | Canon, puntos de entrada A–D, ficha y referencia |
+| [`Emi_Janzuke/`](Emi_Janzuke/) | Emi Janzuke (la alumna sin energía que convierte en jefe final a quien pega cerca de ella) | Canon, puntos de entrada A–E, veinticuatro personajes en cuatro géneros, ficha y referencias |
 
 ## En qué se diferencia de `GOT/`
 

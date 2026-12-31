@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emi Janzuke — Partida Forzada</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;800&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap');
+  :root {
+    --energia:#5cc4e6;
+    --tinta:#0e0d13; --tinta2:#17151f; --linea:#2d2a3a;
+    --papel:#e9e0c9; --papel2:#d6c9a6; --sello:#b3261e;
+    --claro:#ece9f2; --gris:#a29db3;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--tinta); color:var(--claro); font-family:'Zen Kaku Gothic New','Hiragino Sans','Noto Sans JP',system-ui,sans-serif; font-size:16px; line-height:1.7; }
+  h1, h2, .talisman, .frase { font-family:'Shippori Mincho B1','Hiragino Mincho ProN','Noto Serif JP',Georgia,serif; }
+  .marco { max-width:920px; margin:0 auto; padding:0 1.1rem; }
+
+  header { border-bottom:1px solid var(--linea); padding:2.6rem 0 2.2rem;
+           background:radial-gradient(60rem 22rem at 18% 0%, color-mix(in srgb, var(--energia) 24%, transparent), transparent 70%); }
+  header .marco { display:flex; gap:2rem; align-items:center; }
+  .talisman { flex:none; writing-mode:vertical-rl; background:linear-gradient(var(--papel),var(--papel2)); color:#1b1712;
+              padding:1.1rem .75rem 3.4rem; font-size:2rem; font-weight:800; letter-spacing:.14em; line-height:1.1;
+              position:relative; min-height:15rem; box-shadow:0 10px 30px rgba(0,0,0,.5); }
+  .talisman::after { content:'呪'; position:absolute; left:50%; bottom:.8rem; transform:translateX(-50%); writing-mode:horizontal-tb;
+              width:1.9rem; height:1.9rem; display:grid; place-items:center; font-size:1.1rem; letter-spacing:0; color:var(--papel); background:var(--sello); }
+  h1 { font-size:clamp(2.1rem,6.5vw,3.8rem); font-weight:800; line-height:1.08; text-wrap:balance; }
+  .sub { color:var(--gris); margin-top:.5rem; }
+  .datos { display:flex; flex-wrap:wrap; gap:.5rem; margin-top:1.2rem; list-style:none; }
+  .datos li { border:1px solid var(--linea); background:var(--tinta2); padding:.2rem .7rem; font-size:.9rem; }
+  .datos b { color:var(--energia); }
+
+  main.marco { padding-top:2.4rem; padding-bottom:4rem; display:grid; gap:2.6rem; }
+  h2 { font-size:1.35rem; font-weight:800; margin-bottom:1rem; padding-left:.8rem; border-left:4px solid var(--energia); line-height:1.3; }
+  .frase { font-size:1.35rem; line-height:1.6; text-align:center; text-wrap:balance; padding:0 1rem; }
+  .doble { display:grid; grid-template-columns:minmax(0,300px) minmax(0,1fr); gap:1.6rem; align-items:start; }
+  .retrato, .hueco { width:100%; border:1px solid var(--linea); display:block; }
+  .hueco { aspect-ratio:3/4; display:grid; place-items:center; color:var(--gris); font-size:.9rem; text-align:center; padding:1rem;
+           background:repeating-linear-gradient(135deg,var(--tinta2) 0 12px,transparent 12px 24px); }
+  table { width:100%; border-collapse:collapse; }
+  td, th { padding:.5rem .6rem .5rem 0; border-bottom:1px solid var(--linea); vertical-align:top; text-align:left; }
+  tr > :first-child { color:var(--gris); width:38%; font-weight:400; }
+  ul.lista { padding-left:1.1rem; } ul.lista li { margin-bottom:.4rem; }
+  em { color:var(--gris); }
+
+  .tecnica { border:1px solid color-mix(in srgb, var(--energia) 55%, var(--linea)); background:var(--tinta2); padding:1.5rem 1.4rem; }
+  .tecnica h2 { border:0; padding:0; margin-bottom:.2rem; font-size:1.7rem; }
+  .capas { list-style:none; display:grid; grid-template-columns:repeat(5,1fr); gap:.4rem; margin-top:1.3rem; }
+  .capas li { border-top:4px solid var(--linea); padding-top:.45rem; font-size:.88rem; line-height:1.3; color:var(--gris); }
+  .capas .si { border-color:var(--energia); color:var(--claro); font-weight:700; }
+  .reserva { display:inline-grid; grid-template-columns:repeat(5,1.5rem); gap:.25rem; vertical-align:middle; }
+  .reserva i { height:.75rem; background:var(--linea); } .reserva i.si { background:var(--energia); }
+
+  .pasos { list-style:none; counter-reset:p; display:grid; grid-template-columns:repeat(5,1fr); gap:1px; background:var(--linea); border:1px solid var(--linea); }
+  .pasos li { counter-increment:p; background:var(--tinta2); padding:.9rem .9rem 1rem; font-size:.95rem; line-height:1.45; color:var(--gris); }
+  .pasos li::before { content:counter(p); display:block; font-size:1.3rem; font-weight:700; color:var(--energia); }
+  .pasos b { display:block; color:var(--claro); }
+  .monedas th { color:var(--energia); font-weight:700; border-bottom-color:var(--energia); }
+  .monedas tr > :first-child { width:20%; color:var(--claro); font-weight:700; }
+  h3 { font-size:1.1rem; margin:1.6rem 0 .2rem; } h3:first-of-type { margin-top:0; }
+  .regla { color:var(--gris); margin-bottom:.8rem; }
+  .galeria { display:grid; grid-template-columns:repeat(auto-fill,minmax(165px,1fr)); gap:1rem; }
+  .galeria figure { border:1px solid var(--linea); background:var(--tinta2); }
+  .galeria img, .galeria .hueco { width:100%; aspect-ratio:3/4; object-fit:cover; object-position:50% 15%; display:block; border:0; border-bottom:1px solid var(--linea); }
+  .galeria .hueco { display:grid; }
+  .galeria figcaption { padding:.6rem .7rem .8rem; font-size:.88rem; line-height:1.4; color:var(--gris); }
+  .galeria b { display:block; color:var(--claro); font-size:.98rem; } .galeria i { font-style:normal; color:var(--energia); display:block; }
+
+  footer { border-top:1px solid var(--linea); color:var(--gris); font-size:.88rem; text-align:center; padding:1.4rem 1rem 2.4rem; }
+  @media (max-width:640px) {
+    header .marco { gap:1.1rem; align-items:flex-start; }
+    .talisman { font-size:1.4rem; min-height:11.5rem; padding:.9rem .5rem 3rem; }
+    .doble, .pasos { grid-template-columns:1fr; }
+    .galeria { grid-template-columns:repeat(2,minmax(0,1fr)); gap:.7rem; }
+    .capas { grid-template-columns:1fr; } .capas li { border-top:0; border-left:4px solid var(--linea); padding:.1rem 0 .1rem .7rem; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="marco">
+    <div class="talisman" lang="ja">雀漬えみ</div>
+    <div>
+      <h1>Emi Janzuke</h1>
+      <p class="sub">La moneda la pone otro</p>
+      <ul class="datos">
+        <li>Grado <b>4</b> oficial</li>
+        <li>Escuela de Tokio, primero</li>
+        <li>17 años en 2018</li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main class="marco">
+  <section class="doble">
+    <img class="retrato" src="referencia_emi_janzuke.jpg" alt="Emi: pelo corto negro azulado con mechones sobre la cara, ojos grises, aros y una barra plateada en la oreja izquierda, chaqueta de cuero negra de cuello alto">
+    <div>
+      <h2>Identidad y aspecto</h2>
+      <table>
+        <tr><td>Apellido</td><td>Janzuke, «empapada en juego». Es un juego de palabras</td></tr>
+        <tr><td>Pelo y ojos</td><td>Corto, negro azulado. Ojos grises</td></tr>
+        <tr><td>Señas</td><td>La barra plateada de la oreja izquierda. Se ve en todos sus personajes</td></tr>
+        <tr><td>Uniforme</td><td>Chaqueta de cuero negra con los bolsillos llenos</td></tr>
+        <tr><td>Le gusta</td><td>Los videojuegos. Todos</td></tr>
+        <tr><td>La encontró</td><td>Ino Takuma, en un andén. Perdió dos asaltos a uno</td></tr>
+        <tr><td>Por qué es hechicera</td><td><em>Sin fijar. Lo decide el jugador</em></td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section class="tecnica">
+    <h2>Partida Forzada</h2>
+    <p class="sub" style="margin:0 0 1rem"><span lang="ja">強制遊戯</span> · Kyōsei Yūgi</p>
+    <p>Quien hace daño a propósito cerca de ella pierde ese golpe y se convierte en el jefe de un videojuego. La ruleta decide el género. Emi elige personaje.</p>
+    <table style="margin-top:1rem">
+      <tr><td>Se activa con</td><td>Un hechicero o una maldición, cualquier daño e intención de hacerlo. La energía da igual</td></tr>
+      <tr><td>Alcance</td><td>Unos diez metros</td></tr>
+      <tr><td>El jefe</td><td>Conserva su técnica y su voluntad. Anuncia los ataques, tiene fases y un punto débil</td></tr>
+      <tr><td>Quien se mete</td><td>Aliado, otro jefe o espectador. Lo decide Emi</td></tr>
+      <tr><td>Quien pierde</td><td>Recibe el golpe anulado, con un escalón más de fuerza</td></tr>
+      <tr><td>No puede</td><td>Empezarla ella, elegir el género, apagarla ni saltar con un civil</td></tr>
+      <tr><td>Cuesta</td><td>Al acabar, diez minutos sin técnica</td></tr>
+    </table>
+    <ul class="capas">
+      <li class="si">Base</li>
+      <li>Extensión</li>
+      <li>Inversión</li>
+      <li>Técnica máxima</li>
+      <li class="si">Dominio</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Cómo va una partida</h2>
+    <ol class="pasos">
+      <li><b>El golpe se anula</b>Y suena una moneda</li>
+      <li><b>Pantalla de reglas</b>La ven los dos</li>
+      <li><b>La ruleta</b>Azar puro</li>
+      <li><b>El jefe</b>El que pegó</li>
+      <li><b>Emi elige</b>Uno, y hasta el final</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Lo que vale el golpe</h2>
+    <table class="monedas">
+      <tr><th>Moneda</th><th>El golpe era</th><th>El jefe</th><th>Quien pierde</th></tr>
+      <tr><td>Calderilla</td><td>Un empujón</td><td>Una fase</td><td>Un golpe serio</td></tr>
+      <tr><td>Moneda</td><td>Un golpe de verdad</td><td>Dos fases</td><td>Una herida grave</td></tr>
+      <tr><td>Billete</td><td>A matar</td><td>Todas</td><td>Un golpe mortal, y algo más</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Sus personajes</h2>
+    <h3>Soulslike</h3>
+    <p class="regla">Tiempo real, tres curas y un jefe con fases.</p>
+    <div class="galeria">
+      <figure><img loading="lazy" src="arquetipos/soulslike/abanderado_de_ceniza.jpg" alt="El Abanderado de Ceniza"><figcaption><b>El Abanderado de Ceniza</b><i>Guerrero</i>Aguanta y devuelve. Es lento</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/soulslike/aguja_del_cenit.jpg" alt="La Aguja del Cénit"><figcaption><b>La Aguja del Cénit</b><i>Mago</i>Lanzas de luz. No resiste dos golpes</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/soulslike/marea_negra.jpg" alt="Marea Negra"><figcaption><b>Marea Negra</b><i>Guerrero</i>Parry, agilidad y ataque. No bloquea</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/soulslike/ronin_sin_cuenta.jpg" alt="El Ronin sin Cuenta"><figcaption><b>El Ronin sin Cuenta</b><i>Guerrero</i>Un corte por espada, y cada una sirve una vez</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/soulslike/dama_del_eclipse.jpg" alt="La Dama del Eclipse"><figcaption><b>La Dama del Eclipse</b><i>Invocadora</i>Lo ve todo. Si llegan a ella, se acabó</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/soulslike/santo_descalzo.jpg" alt="El Santo Descalzo"><figcaption><b>El Santo Descalzo</b><i>Brujo</i>Maldiciones que paga con su vida</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/soulslike/carnero_de_otono.jpg" alt="El Carnero de Otoño"><figcaption><b>El Carnero de Otoño</b><i>Transformista</i>Más bestia cuanto más herido</figcaption></figure>
+    </div>
+    <h3>Rol</h3>
+    <p class="regla">Por turnos. Los objetos son lo que lleve en los bolsillos.</p>
+    <div class="galeria">
+      <figure><img loading="lazy" src="arquetipos/rol/doble_viento.jpg" alt="El Doble Viento"><figcaption><b>El Doble Viento</b><i>Duelista</i>Dos ataques por turno. Sin defensa</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/rol/mascara_rota.jpg" alt="La Máscara Rota"><figcaption><b>La Máscara Rota</b><i>Asesino</i>Veneno y sangrado. Necesita tiempo</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/rol/rey_cornudo.jpg" alt="El Rey Cornudo"><figcaption><b>El Rey Cornudo</b><i>Caballero oscuro</i>Debilita al jefe. Actúa el último</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/rol/paladina_carmesi.jpg" alt="La Paladina Carmesí"><figcaption><b>La Paladina Carmesí</b><i>Paladín</i>Cura y protege. Sola, pega poco</figcaption></figure>
+      <figure><div class="hueco">Sin imagen</div><figcaption><b>La Llama del Torii</b><i>Espada elemental</i>Busca la debilidad. Si falla, puede curar al jefe</figcaption></figure>
+    </div>
+    <h3>Lucha</h3>
+    <p class="regla">Al mejor de tres asaltos.</p>
+    <div class="galeria">
+      <figure><img loading="lazy" src="arquetipos/lucha/cresta_negra.jpg" alt="La Cresta Negra"><figcaption><b>La Cresta Negra</b><i>Presión</i>La más rápida. Poca vida</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/lucha/oni_azul.jpg" alt="El Oni Azul"><figcaption><b>El Oni Azul</b><i>Agarrador</i>Agarres imparables. Tiene que llegar</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/lucha/estela.jpg" alt="La Estela"><figcaption><b>La Estela</b><i>Distancia</i>Pega desde lejos. De cerca, nada</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/lucha/enterrador.jpg" alt="El Enterrador"><figcaption><b>El Enterrador</b><i>Pesado</i>El ataúd es arma y escudo. Se ve venir</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/lucha/maestro_de_ceremonias.jpg" alt="El Maestro de Ceremonias"><figcaption><b>El Maestro de Ceremonias</b><i>Tramposo</i>Cadena y engaños. Cada truco, una vez</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/lucha/cuatro_manos.jpg" alt="El Cuatro Manos"><figcaption><b>El Cuatro Manos</b><i>Posturas</i>Ataca y se cubre a la vez. Difícil</figcaption></figure>
+    </div>
+    <h3>Supervivencia</h3>
+    <p class="regla">Al jefe no se le mata. Tres piezas y a la puerta.</p>
+    <div class="galeria">
+      <figure><img loading="lazy" src="arquetipos/supervivencia/agente.jpg" alt="El Agente"><figcaption><b>El Agente</b><i>Tirador</i>No falla. Doce balas</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/supervivencia/carronero.jpg" alt="El Carroñero"><figcaption><b>El Carroñero</b><i>Saqueador</i>Encuentra el doble. Hace ruido</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/supervivencia/vendado.jpg" alt="El Vendado"><figcaption><b>El Vendado</b><i>Cuerpo a cuerpo</i>Planta cara al jefe. Deja rastro</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/supervivencia/sin_rostro.jpg" alt="El Sin Rostro"><figcaption><b>El Sin Rostro</b><i>Sigilo</i>A oscuras no existe. Un solo disparo</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/supervivencia/ciervo.jpg" alt="El Ciervo"><figcaption><b>El Ciervo</b><i>Cazador</i>Rastrea y pone trampas. En un pasillo no cabe</figcaption></figure>
+      <figure><img loading="lazy" src="arquetipos/supervivencia/repetidor.jpg" alt="El Repetidor"><figcaption><b>El Repetidor</b><i>Corredor</i>Rápido y manitas. No pelea</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Capacidades</h2>
+    <table>
+      <tr><td>Reserva</td><td><span class="reserva" role="img" aria-label="Casi nula, 0 de 5"><i></i><i></i><i></i><i></i><i></i></span></td></tr>
+      <tr><td>Cuerpo a cuerpo</td><td><span class="reserva" role="img" aria-label="Ninguno, 0 de 5"><i></i><i></i><i></i><i></i><i></i></span></td></tr>
+      <tr><td>Videojuegos</td><td><span class="reserva" role="img" aria-label="5 de 5"><i class="si"></i><i class="si"></i><i class="si"></i><i class="si"></i><i class="si"></i></span></td></tr>
+      <tr><td>Puntos flojos</td><td>Un civil con un cuchillo, los diez minutos de después y sus propios compañeros</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>Puntos de entrada</h2>
+    <table>
+      <tr><td>A · Escuela de Tokio, junio</td><td>«Pulsa start»</td></tr>
+      <tr><td>B · Un andén, mayo</td><td>«Jefe final»</td></tr>
+      <tr><td>C · Unos recreativos de Nakano, junio</td><td>«Fuego amigo»</td></tr>
+      <tr><td>D · Centro de detención, julio</td><td>«Nueve, ocho, siete»</td></tr>
+      <tr><td>E · Akihabara, agosto</td><td>«Sin moneda»</td></tr>
+    </table>
+  </section>
+</main>
+<footer>Resumen visual de CANON_EMI_JANZUKE.md v1.0. Si hay diferencias, manda el canon.</footer>
+</body>
+</html>
