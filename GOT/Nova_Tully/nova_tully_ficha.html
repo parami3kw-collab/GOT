@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova Tully — El Tiburón Blanco</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
+  :root { --fondo:#090d15; --panel:#0f1522; --linea:#26324a; --rojo:#e0533c; --azul:#7f9fe6; --plata:#e8edf4; --gris:#a2aec0; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--fondo); color:var(--plata); font-family:'EB Garamond',Georgia,serif; font-size:17px; line-height:1.7; }
+  header { background:var(--panel); border-bottom:1px solid var(--linea); padding:3rem 1rem 2.2rem; text-align:center; }
+  .eyebrow { font-family:'Cinzel',serif; font-size:.7rem; letter-spacing:.3em; color:var(--azul); text-transform:uppercase; margin-bottom:1rem; }
+  h1 { font-family:'Cinzel',serif; font-size:clamp(2.1rem,7vw,4.2rem); font-weight:900; color:var(--rojo); letter-spacing:.04em; line-height:1.05; }
+  .subtitulo { font-style:italic; color:var(--gris); margin-top:.5rem; }
+  .banda { background:var(--linea); border-block:1px solid var(--azul); padding:.7rem 1rem; text-align:center; font-family:'Cinzel',serif; font-size:.78rem; letter-spacing:.18em; }
+  main { max-width:860px; margin:0 auto; padding:3rem 1rem 5rem; display:grid; gap:2.5rem; }
+  .bloque { background:var(--panel); border:1px solid var(--linea); border-left:3px solid var(--azul); padding:1.8rem 1.4rem; min-width:0; }
+  .bloque.rojo { border-left-color:var(--rojo); }
+  .bloque-titulo { font-family:'Cinzel',serif; font-size:.74rem; letter-spacing:.24em; text-transform:uppercase; color:var(--azul); margin-bottom:1.2rem; padding-bottom:.6rem; border-bottom:1px solid var(--linea); font-weight:600; }
+  .frase { font-size:1.45rem; line-height:1.4; text-align:center; font-style:italic; margin-bottom:1.3rem; }
+  .imagen { display:block; width:100%; height:auto; border:1px solid var(--linea); }
+  .pie { font-size:1rem; color:var(--gris); margin-top:.9rem; line-height:1.55; }
+  .pie b { color:var(--plata); font-weight:500; }
+  .todas { list-style:none; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:.2rem 1.6rem; margin-bottom:1.4rem; }
+  .todas li { border-bottom:1px solid var(--linea); padding:.45rem 0; margin:0; }
+  .versiones { display:grid; grid-template-columns:auto 1fr; gap:.7rem 1.1rem; align-items:baseline; }
+  .versiones dt { font-family:'Cinzel',serif; font-weight:600; font-size:1.35rem; color:var(--azul); text-align:right; line-height:1.3; }
+  .versiones dd { min-width:0; line-height:1.5; }
+  .versiones dd b { font-weight:500; }
+  .versiones dd span { color:var(--gris); }
+  .tabla-madera { background:repeating-linear-gradient(3deg,#4a3524 0 7px,#443020 7px 11px,#4e3928 11px 19px); border:1px solid #2a1d13; border-radius:3px; padding:1.6rem 1rem; text-align:center; }
+  .tabla-madera ul { list-style:none; padding:0; display:grid; grid-template-columns:repeat(4,1fr); gap:.7rem .8rem; }
+  .tabla-madera li { font-family:'Cinzel',serif; font-size:1rem; letter-spacing:.08em; margin:0; color:#f0dcc0; text-shadow:0 -1px 0 #1c1209,0 1px 0 #6b4f37; }
+  .arma { display:grid; grid-template-columns:240px 1fr; gap:1.4rem; align-items:center; }
+  .arma img { display:block; width:100%; height:auto; border:1px solid var(--linea); }
+  table { width:100%; border-collapse:collapse; font-size:1rem; }
+  td, th { padding:.45rem .5rem; border-bottom:1px solid var(--linea); vertical-align:top; text-align:left; }
+  th { font-family:'Cinzel',serif; font-size:.7rem; letter-spacing:.12em; color:var(--azul); }
+  td:first-child { color:var(--azul); width:30%; }
+  .opciones td:first-child { width:2.2rem; color:var(--rojo); }
+  ul { padding-left:1.2rem; } li { margin-bottom:.4rem; }
+  em { color:var(--gris); }
+  .frase em { color:inherit; }
+  footer { text-align:center; color:var(--gris); font-size:.9rem; padding:0 1rem 3rem; }
+  @media (max-width:560px) { .todas, .arma { grid-template-columns:1fr; } .tabla-madera ul { grid-template-columns:1fr 1fr; } .arma img { max-width:240px; margin:0 auto; } .banda { letter-spacing:.08em; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Casa Tully · Aguasdulces · «Familia, Deber, Honor»</div>
+  <h1>Ser Nova Tully</h1>
+  <p class="subtitulo">El Tiburón Blanco</p>
+</header>
+<div class="banda">1,96 m · 24 años en 298 DC · Armado por el Pez Negro</div>
+<main>
+  <section class="bloque rojo">
+    <p class="frase">«Hay peces muy grandes para los ríos»</p>
+    <img class="imagen" src="referencia_nova.jpg" alt="A la izquierda, un caballero de armadura oscura con un manto azul hecho jirones y una espada muy larga. A la derecha, Nova sin armadura: pelo rojo en coleta, ojos azules, espalda ancha y cicatrices en la espalda y en el brazo izquierdo. Al lado, el escudo de la trucha y el emblema del tiburón blanco">
+    <p class="pie">Con armadura y sin ella. <b>Los rótulos y los nombres no existen en la partida.</b></p>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Identidad</div>
+    <table>
+      <tr><td>Padres</td><td>Lord Hoster Tully y lady Minisa, que murió al nacer él <em>(por defecto)</em></td></tr>
+      <tr><td>Hermanos</td><td>Catelyn, Lysa y Edmure. Él es el pequeño</td></tr>
+      <tr><td>Lo crio</td><td>Catelyn, hasta que se fue al Norte. Él tenía nueve años <em>(por defecto)</em></td></tr>
+      <tr><td>Lo armó</td><td>Su tío, ser Brynden, el Pez Negro</td></tr>
+      <tr><td>Cuerpo</td><td>Grande, fuerte y resistente. Pelo rojo, ojos azules, muchas cicatrices</td></tr>
+      <tr><td>Oficio</td><td>Lleva la patrulla del río, unos cuarenta jinetes <em>(por defecto)</em></td></tr>
+      <tr><td>El mar</td><td>No lo ha visto nunca <em>(por defecto)</em></td></tr>
+    </table>
+  </section>
+  <section class="bloque rojo">
+    <div class="bloque-titulo">Remanso, año 294</div>
+    <p style="margin-bottom:1.1rem">Tenía veinte años y era escudero. Su tío lo dejó en un pueblo con diez hombres y siguió un rastro. <b>El rastro era falso.</b> Cayeron treinta. Lo que dicen todas las versiones es esto:</p>
+    <ul class="todas">
+      <li>Tenía roto el brazo bueno</li>
+      <li>Estaba agotado y sangraba</li>
+      <li>El sol, el sudor y la postura</li>
+      <li>El depredador parecía él</li>
+      <li>De los treinta salieron diez</li>
+      <li>Acabaron en la Guardia de la Noche</li>
+    </ul>
+    <p>En lo demás no coinciden. Edmure las apunta en un cuaderno, y va por la cuarenta y tres <em>(las versiones, por defecto)</em>:</p>
+    <dl class="versiones" style="margin-top:1.1rem">
+      <dt>1</dt><dd><b>La barquera.</b> <span>Salió del río con el sol detrás y no dijo una palabra</span></dd>
+      <dt>2–20</dt><dd><b>Las diecinueve casas.</b> <span>En cada una, peleó delante de su puerta</span></dd>
+      <dt>21</dt><dd><b>Dunn, su sargento.</b> <span>«Éramos once»</span></dd>
+      <dt>27</dt><dd><b>Los Frey.</b> <span>Eran doce y estaban borrachos</span></dd>
+      <dt>29</dt><dd><b>La posada de la Encrucijada.</b> <span>Eran cien, y uno era un gigante</span></dd>
+      <dt>33</dt><dd><b>La canción.</b> <span>El tiburón tiene patas</span></dd>
+      <dt>43</dt><dd><b>El mercado de Harroway.</b> <span>Murió allí. Este es un primo</span></dd>
+      <dt>—</dt><dd><b>El Pez Negro.</b> <span>«Llegué tarde»</span></dd>
+    </dl>
+    <p class="pie"><b>Lo que pasó de verdad lo sabe Nova.</b> Es decir, el jugador.</p>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">La tabla del sauce</div>
+    <div class="tabla-madera"><ul>
+      <li>Hob</li><li>Ronel</li><li>Cley</li><li>Alan</li><li>Tim</li><li>Mark</li><li>Joss</li><li>Perrin</li>
+    </ul></div>
+    <p class="pie">Está en Remanso. La talló Dunn. Siete de los diez que se quedaron con él, y el hijo de la barquera. <b>En las canciones no salen</b> <em>(por defecto)</em>.</p>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">El mandoble</div>
+    <div class="arma">
+      <img src="arma_mandoble.jpg" alt="Mandoble de hoja recta y ancha, con el centro oscuro y los filos claros, guarda gruesa de brazos cortos, metal labrado con nudos sobre la hoja, puño negro y pomo en punta de cono">
+      <div>
+        <p>Es la espada del jefe de la banda, <b>la que le rompió el brazo</b>. Se la puso su tío al lado de la cama <em>(por defecto)</em>.</p>
+        <p class="pie">No es acero valyrio y no tiene nombre. Bajo techo estorba. El manto azul que lleva con la armadura es la bandera que tenían aquel día los diez <em>(por defecto)</em>.</p>
+      </div>
+    </div>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Cómo pelea</div>
+    <table>
+      <tr><th>Área</th><th>Nivel (por defecto)</th></tr>
+      <tr><td>Aguante</td><td>Excepcional. Empieza despacio y va a más</td></tr>
+      <tr><td>Fuerza</td><td>Muy alta</td></tr>
+      <tr><td>Mandoble</td><td>Muy alta</td></tr>
+      <tr><td>La otra mano</td><td>Buena. La aprendió aquella tarde</td></tr>
+      <tr><td>Rastro y patrulla</td><td>Alta. Mira dos veces todos los rastros</td></tr>
+      <tr><td>Justa</td><td>Media. Es un blanco enorme</td></tr>
+      <tr><td>Corte</td><td>Poca</td></tr>
+      <tr><td>Por dónde se le gana</td><td>En el primer minuto, en un sitio estrecho o yendo al antebrazo izquierdo</td></tr>
+    </table>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Los suyos</div>
+    <ul>
+      <li><b>El Pez Negro:</b> «Eres grande. Eso no es un oficio».</li>
+      <li><b>Lord Hoster:</b> «Una trucha, un pez negro y un tiburón. Yo solo quería nietos».</li>
+      <li><b>Edmure:</b> «La cuarenta y tres. Siéntate, que esta te mata».</li>
+      <li><b>Catelyn:</b> «Ponte derecho».</li>
+      <li><b>Meñique:</b> «La última vez que os vi cabíais en un cubo, ser».</li>
+    </ul>
+    <p class="pie"><em>(Todas por defecto: dan el tono, no se han dicho todavía.)</em></p>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Puntos de entrada</div>
+    <table class="opciones">
+      <tr><td>A</td><td>La cuarenta y cuatro (Aguasdulces, 298)</td></tr>
+      <tr><td>B</td><td>Ponte derecho (posada de la Encrucijada, 298)</td></tr>
+      <tr><td>C</td><td>Diez hombres (los saqueos de Gregor, 298)</td></tr>
+      <tr><td>D</td><td>Da igual cuál (la boda que piden los Frey, 299)</td></tr>
+      <tr><td>E</td><td>Voy a buscar un árbol (los Gemelos, 299)</td></tr>
+      <tr><td>F</td><td>Remanso (294, con veinte años)</td></tr>
+    </table>
+  </section>
+</main>
+<footer>Resumen visual de CANON_NOVA.md v1.0. Si hay diferencias, manda el canon.</footer>
+</body>
+</html>

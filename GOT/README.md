@@ -39,5 +39,6 @@ Cada carpeta es una partida independiente, con todo el material de su personaje 
 | [`Blare/`](Blare/) | Blare (la espada de Tywin, 1,97 m, su respuesta a la Montaña, traído a la fuerza del mar de hierba) | Prompt maestro, canon, puntos de entrada A–F, ficha, referencias y armas |
 | [`Alodia_Tyrell/`](Alodia_Tyrell/) | Alodia Tyrell (hermana menor de Loras y más alta que él, 1,86 m; no reconoce las caras y hace cinco cosas con la espada, mil veces) | Prompt maestro, canon, puntos de entrada A–F, ficha, referencia, espada y máscara |
 | [`Ophelia_Baratheon/`](Ophelia_Baratheon/) | Ophelia Baratheon (la primera hija de Robert y Cersei, la que le ganó a la fiebre; 1,89 m, y quien quiera casarse con ella tiene que ganarle) | Prompt maestro, canon, puntos de entrada A–F, ficha, referencias, armas y yelmo |
+| [`Nova_Tully/`](Nova_Tully/) | Ser Nova Tully (el hermano pequeño de Catelyn, armado por el Pez Negro; 1,96 m, el Tiburón Blanco: hay más de cuarenta versiones de lo que hizo, y todas coinciden en un brazo roto) | Prompt maestro, canon, puntos de entrada A–F, ficha, referencia y espada |
 
 Dentro de cada carpeta, su `README.md` indica el orden en que hay que cargar los archivos en la IA.
