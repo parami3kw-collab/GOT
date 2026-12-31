@@ -13,7 +13,7 @@
 >
 > **Lo que no está fijado** aparece como *(sin fijar)*. El simulador **no lo inventa por su cuenta**: lo decide el jugador, o se fija en silencio la primera vez que importe y luego no cambia.
 >
-> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Alari Karstark, Soren Tyrell, Cassia Nieve, Cyrril Lannister, Lucios Baratheon, Nora Lannister, Yuna Baelish, Jianara Greyjoy, Emi Baratheon, Blare y Alodia Tyrell) **no existen** en esta partida. En particular, **ni Wiken, ni Irya, ni Cassia existen**: aquí Robb y Arya no tienen gemelos, Jon no tiene gemela y **entre Robb y Sansa está Calder**.
+> **Partida independiente:** no se mezcla con ninguna otra partida de este repositorio. Los personajes jugadores de las demás partidas (Elys Lafret, Vidich Hill, Vlimir Tyrell, Dintal Tyrell, Lanly Baratheon, Wiken Stark, Jian, Aliandra Martell, Argella Baratheon, Steffon Baratheon, Kivic, Lancelot, Eddard Arryn, Ren, Rembi Blackwood, Yanara, Rina Tyrell, Jonas, Gerald, Irya Stark, Renel Flores, Lina Frey, Alari Karstark, Soren Tyrell, Cassia Nieve, Cyrril Lannister, Lucios Baratheon, Nora Lannister, Yuna Baelish, Jianara Greyjoy, Emi Baratheon, Blare, Alodia Tyrell y Ophelia Baratheon) **no existen** en esta partida. En particular, **ni Wiken, ni Irya, ni Cassia existen**: aquí Robb y Arya no tienen gemelos, Jon no tiene gemela y **entre Robb y Sansa está Calder**.
 
 ---
 

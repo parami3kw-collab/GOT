@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ophelia Baratheon — La primera hija del rey</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap');
+  :root { --fondo:#0e0c09; --panel:#17140f; --linea:#3a3124; --oro:#e9bd4b; --oro2:#b9913f; --crema:#f3ecdc; --gris:#b0a68d; --verde:#4fb394; --hierro:#b0603f; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--fondo); color:var(--crema); font-family:'EB Garamond',Georgia,serif; font-size:17px; line-height:1.7; }
+  header { background:var(--panel); border-bottom:1px solid var(--linea); padding:3rem 1rem 2.2rem; text-align:center; }
+  .eyebrow { font-family:'Cinzel',serif; font-size:.7rem; letter-spacing:.3em; color:var(--oro2); text-transform:uppercase; margin-bottom:1rem; }
+  h1 { font-family:'Cinzel',serif; font-size:clamp(2.1rem,7vw,4.2rem); font-weight:900; color:var(--oro); letter-spacing:.04em; line-height:1.05; }
+  .subtitulo { font-style:italic; color:var(--gris); margin-top:.5rem; }
+  .banda { background:var(--linea); border-block:1px solid var(--oro2); padding:.7rem 1rem; text-align:center; font-family:'Cinzel',serif; font-size:.78rem; letter-spacing:.18em; color:var(--crema); }
+  main { max-width:860px; margin:0 auto; padding:3rem 1rem 5rem; display:grid; gap:2.5rem; }
+  .bloque { background:var(--panel); border:1px solid var(--linea); border-left:3px solid var(--oro2); padding:1.8rem 1.4rem; min-width:0; }
+  .bloque.aviso { border-left-color:var(--hierro); }
+  .bloque.madre { border-left-color:var(--verde); }
+  .bloque-titulo { font-family:'Cinzel',serif; font-size:.74rem; letter-spacing:.24em; text-transform:uppercase; color:var(--oro2); margin-bottom:1.2rem; padding-bottom:.6rem; border-bottom:1px solid var(--linea); font-weight:600; }
+  .pared { display:block; width:100%; height:auto; border:1px solid var(--linea); }
+  .ley { font-size:1.3rem; line-height:1.45; text-align:center; margin-bottom:1.3rem; }
+  .ley b { color:var(--oro); font-weight:500; }
+  .pie { font-size:1rem; color:var(--gris); margin-top:.9rem; line-height:1.55; }
+  .pie b { color:var(--crema); font-weight:500; }
+  .retrato { display:block; width:100%; max-width:380px; height:auto; margin:0 auto; border:1px solid var(--oro2); }
+  .dias { display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:1.2rem; }
+  .dia { border:1px solid var(--linea); padding:1.1rem 1rem; min-width:0; }
+  .dia h3 { font-family:'Cinzel',serif; font-size:.74rem; letter-spacing:.14em; font-weight:600; color:var(--verde); margin-bottom:.5rem; }
+  .dia.malo h3 { color:var(--hierro); }
+  .dia q { display:block; font-style:italic; font-size:1.3rem; line-height:1.35; margin-bottom:.5rem; quotes:"«" "»"; }
+  .dia p { font-size:1rem; color:var(--gris); line-height:1.5; }
+  .mesa { font-size:1.2rem; line-height:1.55; margin-bottom:1rem; }
+  .mesa span { display:block; }
+  .mesa .renly { color:var(--oro); }
+  .piezas { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; }
+  .piezas figure { min-width:0; }
+  .piezas .marco { aspect-ratio:1; border:1px solid var(--linea); overflow:hidden; background:#201c15; }
+  .piezas .marco img { display:block; width:100%; height:100%; object-fit:cover; }
+  .piezas .marco.claro { background:#d8ccb2; }
+  .piezas .marco.claro img { mix-blend-mode:multiply; }
+  .piezas figcaption { font-size:1rem; line-height:1.45; padding-top:.55rem; color:var(--gris); }
+  .piezas figcaption b { color:var(--oro); font-weight:500; }
+  table { width:100%; border-collapse:collapse; font-size:1rem; }
+  td, th { padding:.45rem .5rem; border-bottom:1px solid var(--linea); vertical-align:top; text-align:left; }
+  th { font-family:'Cinzel',serif; font-size:.7rem; letter-spacing:.12em; color:var(--oro2); }
+  td:first-child { color:var(--oro); width:32%; }
+  .medidos td:nth-child(2), .medidos th:nth-child(2) { width:36%; }
+  .opciones td:first-child { width:2.2rem; }
+  ul { padding-left:1.2rem; } li { margin-bottom:.4rem; }
+  em { color:var(--gris); }
+  footer { text-align:center; color:var(--gris); font-size:.9rem; padding:0 1rem 3rem; }
+  @media (max-width:560px) { .piezas, .dias { grid-template-columns:1fr; } .banda { letter-spacing:.08em; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">Casa Baratheon · Desembarco del Rey · «Nuestra es la furia»</div>
+  <h1>Ophelia Baratheon</h1>
+  <p class="subtitulo">La primera hija de Robert y Cersei. A la fiebre también le ganó</p>
+</header>
+<div class="banda">1,89 m · ~17 años en 298 DC · Soltera por su propia ley</div>
+<main>
+  <section class="bloque">
+    <p class="ley">Quien quiera casarse con ella <b>tiene que ganarle</b>.</p>
+      <svg class="pared" viewBox="0 0 860 500" role="img" aria-label="Una pared con catorce escudos rotos en tres filas. Los tres primeros llevan una correa. Al final queda un clavo vacío">
+      <defs>
+      <clipPath id="e"><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z"/></clipPath>
+      <pattern id="piedra" width="120" height="64" patternUnits="userSpaceOnUse">
+      <rect width="120" height="64" fill="#1c1812"/>
+      <path d="M0 .75 H120 M0 32 H120 M30 0 V32 M90 32 V64" stroke="#2d271c" stroke-width="1.5" fill="none"/></pattern>
+      </defs>
+      <rect width="860" height="500" fill="url(#piedra)"/>
+      <g transform="translate(50 28) rotate(-4 50 0)"><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" transform="translate(5 7)" fill="#000" fill-opacity=".45"/><g clip-path="url(#e)"><rect x="-2" y="-6" width="104" height="132" fill="#6b5a78"/><rect x="50" y="-6" width="52" height="132" fill="#cfc7b4"/><path d="M44 -6 L58 -6 L52 24 L62 44 L48 70 L56 98 L50 126 L45 98 L38 72 L51 46 L42 26 Z" fill="#1c1812"/></g><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" fill="none" stroke="#7c7466" stroke-width="4"/><g transform="rotate(-9 50 70)"><rect x="-10" y="62" width="120" height="15" fill="#7a4e2a" stroke="#2a1a0d" stroke-width="1.5"/><rect x="60" y="58" width="20" height="23" rx="2" fill="none" stroke="#e9bd4b" stroke-width="3.5"/><path d="M60 69.5 H76" stroke="#e9bd4b" stroke-width="3"/></g><circle cx="50" cy="12" r="5" fill="#d8d0bf" stroke="#2a241a" stroke-width="1.5"/></g>
+      <g transform="translate(215 28) rotate(3 50 0)"><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" transform="translate(5 7)" fill="#000" fill-opacity=".45"/><g clip-path="url(#e)"><rect x="-2" y="-6" width="104" height="132" fill="#2f4650"/><path d="M-6 6 L20 -14 L112 88 L86 112 Z" fill="#c9b98c"/><path d="M102 18 L70 34 L60 30 L30 58 L22 54 L-4 74 L-4 84 L24 64 L34 68 L62 42 L72 46 L102 32 Z" fill="#1c1812"/></g><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" fill="none" stroke="#7c7466" stroke-width="4"/><g transform="rotate(-9 50 70)"><rect x="-10" y="62" width="120" height="15" fill="#7a4e2a" stroke="#2a1a0d" stroke-width="1.5"/><rect x="60" y="58" width="20" height="23" rx="2" fill="none" stroke="#e9bd4b" stroke-width="3.5"/><path d="M60 69.5 H76" stroke="#e9bd4b" stroke-width="3"/></g><circle cx="50" cy="12" r="5" fill="#d8d0bf" stroke="#2a241a" stroke-width="1.5"/></g>
+      <g transform="translate(380 28) rotate(-2 50 0)"><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" transform="translate(5 7)" fill="#000" fill-opacity=".45"/><g clip-path="url(#e)"><rect x="-2" y="-6" width="104" height="132" fill="#7d4034"/><path d="M-6 96 L50 40 L106 96 V68 L50 12 L-6 68 Z" fill="#d2bd8f"/><path d="M70 -6 L88 -6 L80 14 L66 32 L72 48 L40 82 L44 96 L28 118 L22 112 L34 94 L30 80 L60 48 L56 32 Z" fill="#1c1812"/></g><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" fill="none" stroke="#7c7466" stroke-width="4"/><g transform="rotate(-9 50 70)"><rect x="-10" y="62" width="120" height="15" fill="#7a4e2a" stroke="#2a1a0d" stroke-width="1.5"/><rect x="60" y="58" width="20" height="23" rx="2" fill="none" stroke="#e9bd4b" stroke-width="3.5"/><path d="M60 69.5 H76" stroke="#e9bd4b" stroke-width="3"/></g><circle cx="50" cy="12" r="5" fill="#d8d0bf" stroke="#2a241a" stroke-width="1.5"/></g>
+      <g transform="translate(545 28) rotate(2 50 0)"><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" transform="translate(5 7)" fill="#000" fill-opacity=".45"/><g clip-path="url(#e)"><rect x="-2" y="-6" width="104" height="132" fill="#a9adac"/><path d="M20 34 h5 v6 h5 v-6 h5 v6 h5 v44 h20 v-44 h5 v-6 h5 v6 h5 v-6 h5 v54 h-20 v10 h-20 v-10 h-20 Z M40 62 h20 v8 h-20 Z" fill="#3e5878"/><path d="M102 18 L70 34 L60 30 L30 58 L22 54 L-4 74 L-4 84 L24 64 L34 68 L62 42 L72 46 L102 32 Z" fill="#1c1812"/></g><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" fill="none" stroke="#7c7466" stroke-width="4"/><circle cx="50" cy="12" r="5" fill="#d8d0bf" stroke="#2a241a" stroke-width="1.5"/></g>
+      <g transform="translate(710 28) rotate(-5 50 0)"><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" transform="translate(5 7)" fill="#000" fill-opacity=".45"/><g clip-path="url(#e)"><rect x="-2" y="-6" width="104" height="132" fill="#a9adac"/><path d="M20 34 h5 v6 h5 v-6 h5 v6 h5 v44 h20 v-44 h5 v-6 h5 v6 h5 v-6 h5 v54 h-20 v10 h-20 v-10 h-20 Z M40 62 h20 v8 h-20 Z" fill="#3e5878"/><path d="M44 -6 L58 -6 L52 24 L62 44 L48 70 L56 98 L50 126 L45 98 L38 72 L51 46 L42 26 Z" fill="#1c1812"/></g><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" fill="none" stroke="#7c7466" stroke-width="4"/><circle cx="50" cy="12" r="5" fill="#d8d0bf" stroke="#2a241a" stroke-width="1.5"/></g>
+      <g transform="translate(50 184) rotate(4 50 0)"><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" transform="translate(5 7)" fill="#000" fill-opacity=".45"/><g clip-path="url(#e)"><rect x="-2" y="-6" width="104" height="132" fill="#a9adac"/><path d="M20 34 h5 v6 h5 v-6 h5 v6 h5 v44 h20 v-44 h5 v-6 h5 v6 h5 v-6 h5 v54 h-20 v10 h-20 v-10 h-20 Z M40 62 h20 v8 h-20 Z" fill="#3e5878"/><path d="M-4 26 L24 40 L40 34 L64 62 L78 58 L104 86 L104 72 L80 46 L66 50 L42 22 L26 28 L-4 12 Z" fill="#1c1812"/></g><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" fill="none" stroke="#7c7466" stroke-width="4"/><circle cx="50" cy="12" r="5" fill="#d8d0bf" stroke="#2a241a" stroke-width="1.5"/></g>
+      <g transform="translate(215 184) rotate(-3 50 0)"><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" transform="translate(5 7)" fill="#000" fill-opacity=".45"/><g clip-path="url(#e)"><rect x="-2" y="-6" width="104" height="132" fill="#3c5a41"/><rect x="-2" y="58" width="104" height="70" fill="#cbbf9a"/><path d="M70 -6 L88 -6 L80 14 L66 32 L72 48 L40 82 L44 96 L28 118 L22 112 L34 94 L30 80 L60 48 L56 32 Z" fill="#1c1812"/></g><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" fill="none" stroke="#7c7466" stroke-width="4"/><circle cx="50" cy="12" r="5" fill="#d8d0bf" stroke="#2a241a" stroke-width="1.5"/></g>
+      <g transform="translate(380 184) rotate(2 50 0)"><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" transform="translate(5 7)" fill="#000" fill-opacity=".45"/><g clip-path="url(#e)"><rect x="-2" y="-6" width="104" height="132" fill="#c4b48c"/><path d="M-4 8 L10 -6 L104 104 L90 118 Z M104 8 L90 -6 L-4 104 L10 118 Z" fill="#5a2f2b"/><path d="M44 -6 L58 -6 L52 24 L62 44 L48 70 L56 98 L50 126 L45 98 L38 72 L51 46 L42 26 Z" fill="#1c1812"/></g><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" fill="none" stroke="#7c7466" stroke-width="4"/><circle cx="50" cy="12" r="5" fill="#d8d0bf" stroke="#2a241a" stroke-width="1.5"/></g>
+      <g transform="translate(545 184) rotate(-2 50 0)"><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" transform="translate(5 7)" fill="#000" fill-opacity=".45"/><g clip-path="url(#e)"><rect x="-2" y="-6" width="104" height="132" fill="#33465f"/><path d="M-2 18 H102 V36 H-2 Z M-2 54 H102 V72 H-2 Z M-2 90 H102 V108 H-2 Z" fill="#c8c1ae"/><path d="M-4 26 L24 40 L40 34 L64 62 L78 58 L104 86 L104 72 L80 46 L66 50 L42 22 L26 28 L-4 12 Z" fill="#1c1812"/></g><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" fill="none" stroke="#7c7466" stroke-width="4"/><circle cx="50" cy="12" r="5" fill="#d8d0bf" stroke="#2a241a" stroke-width="1.5"/></g>
+      <g transform="translate(710 184) rotate(5 50 0)"><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" transform="translate(5 7)" fill="#000" fill-opacity=".45"/><g clip-path="url(#e)"><rect x="-2" y="-6" width="104" height="132" fill="#8a6a2e"/><path d="M50 -6 H102 V58 H50 Z M-2 58 H50 V126 H-2 Z" fill="#2b2620"/><path d="M102 18 L70 34 L60 30 L30 58 L22 54 L-4 74 L-4 84 L24 64 L34 68 L62 42 L72 46 L102 32 Z" fill="#1c1812"/></g><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" fill="none" stroke="#7c7466" stroke-width="4"/><circle cx="50" cy="12" r="5" fill="#d8d0bf" stroke="#2a241a" stroke-width="1.5"/></g>
+      <g transform="translate(50 340) rotate(-4 50 0)"><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" transform="translate(5 7)" fill="#000" fill-opacity=".45"/><g clip-path="url(#e)"><rect x="-2" y="-6" width="104" height="132" fill="#cfc8b8"/><path d="M-6 96 L50 40 L106 96 V68 L50 12 L-6 68 Z" fill="#3d5a52"/><path d="M44 -6 L58 -6 L52 24 L62 44 L48 70 L56 98 L50 126 L45 98 L38 72 L51 46 L42 26 Z" fill="#1c1812"/></g><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" fill="none" stroke="#7c7466" stroke-width="4"/><circle cx="50" cy="12" r="5" fill="#d8d0bf" stroke="#2a241a" stroke-width="1.5"/></g>
+      <g transform="translate(215 340) rotate(3 50 0)"><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" transform="translate(5 7)" fill="#000" fill-opacity=".45"/><g clip-path="url(#e)"><rect x="-2" y="-6" width="104" height="132" fill="#5b2f3a"/><rect x="-2" y="58" width="104" height="70" fill="#b9a87d"/><path d="M-4 26 L24 40 L40 34 L64 62 L78 58 L104 86 L104 72 L80 46 L66 50 L42 22 L26 28 L-4 12 Z" fill="#1c1812"/></g><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" fill="none" stroke="#7c7466" stroke-width="4"/><circle cx="50" cy="12" r="5" fill="#d8d0bf" stroke="#2a241a" stroke-width="1.5"/></g>
+      <g transform="translate(380 340) rotate(-2 50 0)"><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" transform="translate(5 7)" fill="#000" fill-opacity=".45"/><g clip-path="url(#e)"><rect x="-2" y="-6" width="104" height="132" fill="#b9b2a2"/><path d="M-6 6 L20 -14 L112 88 L86 112 Z" fill="#374a3a"/><path d="M70 -6 L88 -6 L80 14 L66 32 L72 48 L40 82 L44 96 L28 118 L22 112 L34 94 L30 80 L60 48 L56 32 Z" fill="#1c1812"/></g><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" fill="none" stroke="#7c7466" stroke-width="4"/><circle cx="50" cy="12" r="5" fill="#d8d0bf" stroke="#2a241a" stroke-width="1.5"/></g>
+      <g transform="translate(545 340) rotate(4 50 0)"><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" transform="translate(5 7)" fill="#000" fill-opacity=".45"/><g clip-path="url(#e)"><rect x="-2" y="-6" width="104" height="132" fill="#40342a"/><rect x="50" y="-6" width="52" height="132" fill="#b88f45"/><path d="M102 18 L70 34 L60 30 L30 58 L22 54 L-4 74 L-4 84 L24 64 L34 68 L62 42 L72 46 L102 32 Z" fill="#1c1812"/></g><path d="M0 4 Q50 -4 100 4 V58 C100 92 72 112 50 122 C28 112 0 92 0 58 Z" fill="none" stroke="#7c7466" stroke-width="4"/><circle cx="50" cy="12" r="5" fill="#d8d0bf" stroke="#2a241a" stroke-width="1.5"/></g>
+      <ellipse cx="767" cy="361" rx="9" ry="4" fill="#000" fill-opacity=".5"/><circle cx="760" cy="352" r="6.5" fill="#e9bd4b" stroke="#2a241a" stroke-width="1.5"/>
+      </svg>
+    <p class="pie">Los tres primeros son de los escuderos que se atrevieron cuando ella tenía doce años. <b>Ninguno ha vuelto a usar un escudo que no lleve atado.</b> Van catorce, de doce casas, y tres son de los Frey. El clavo es para el siguiente <em>(la cuenta, por defecto)</em>.</p>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Identidad y apariencia</div>
+    <img class="retrato" src="referencia_ophelia.jpg" alt="Ophelia: pelo negro, largo y ondulado, ojos verdes, arañazos en la cara, armadura negra con los filos de oro y una espada en alto, sujeta con las dos manos. Arriba, el venado coronado de los Baratheon">
+    <table style="margin-top:1.4rem">
+      <tr><td>Padres</td><td>Robert Baratheon y Cersei Lannister</td></tr>
+      <tr><td>Hermanos</td><td>Joffrey, Myrcella y Tommen. Ella es la mayor, y no la heredera</td></tr>
+      <tr><td>Edad</td><td>~17 años <em>(por defecto)</em></td></tr>
+      <tr><td>De su madre</td><td>La belleza y los ojos verdes</td></tr>
+      <tr><td>De su padre</td><td>El pelo negro, la risa <em>(por defecto)</em> y todo lo demás</td></tr>
+      <tr><td>La llaman</td><td>«La Cierva». Robert dice que a esta le han salido los cuernos <em>(por defecto)</em></td></tr>
+      <tr><td>Emblema</td><td>El venado solo. Joffrey lleva el venado y el león <em>(por defecto)</em></td></tr>
+    </table>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Padre e hija, medidos</div>
+    <table class="medidos">
+      <tr><th></th><th>Robert a los veinte</th><th>Ophelia</th></tr>
+      <tr><td>Fuerza y potencia</td><td>Las del Tridente</td><td>Las mismas, o más</td></tr>
+      <tr><td>Aguante</td><td>Un día entero de batalla</td><td>El mismo, o más</td></tr>
+      <tr><td>Brutalidad</td><td>La de las canciones</td><td>La misma</td></tr>
+      <tr><td>Agilidad</td><td>Poca</td><td><b>Mucha</b></td></tr>
+      <tr><td>Flexibilidad</td><td>Ninguna</td><td><b>Mucha</b></td></tr>
+      <tr><td>Paciencia</td><td>Ninguna</td><td>La de su padre</td></tr>
+    </table>
+    <ul style="margin-top:1.2rem">
+      <li><b>La enseña Robert</b>, todas las mañanas. Por eso aquí el rey no está tan gordo. A Jaime no le deja ni acercarse.</li>
+      <li><b>A esperar no la ha enseñado</b>, porque él tampoco sabe <em>(por defecto)</em>. Es por donde se le entra.</li>
+      <li>Como el que le gane se casa con ella, los buenos de la corte no la aprietan. <b>Ella no lo sabe</b> <em>(por defecto)</em>.</li>
+    </ul>
+  </section>
+  <section class="bloque madre">
+    <div class="bloque-titulo">Con su madre</div>
+    <div class="dias">
+      <div class="dia"><h3>Los días buenos</h3><q>Siéntate, que no llego.</q><p>Empiezan por el pelo. Se lo aparta de la cara y la defiende de quien haga falta.</p></div>
+      <div class="dia malo"><h3>Los días malos</h3><q>No te rías así.</q><p>Empiezan por la ropa. Ese día es «la hija de tu padre», y Cersei se va de la habitación.</p></div>
+    </div>
+    <p class="pie">No depende de lo que haga Ophelia. <em>(Que hay días buenos y malos lo ha dicho el jugador. Cómo se notan, por defecto.)</em></p>
+  </section>
+  <section class="bloque aviso">
+    <div class="bloque-titulo">Con su hermano</div>
+    <p class="mesa"><span>—Cuando sea rey… —dijo Joffrey.</span><span class="renly">—Si lo eres —dijo Renly, sin levantar los ojos de la copa.</span></p>
+    <ul>
+      <li><b>No lo soporta.</b> Ha pensado en levantarse contra él si llega el día, y la culpa es de Renly <em>(la escena de arriba, por defecto)</em>.</li>
+      <li>La ley de la pared <b>vale mientras viva Robert</b>. Joffrey ya ha dicho lo que hará después <em>(por defecto)</em>.</li>
+      <li>Decirlo en voz alta es traición. <b>Si el día llega, y qué hace entonces, lo decide el jugador.</b></li>
+    </ul>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Lo que lleva encima</div>
+    <div class="piezas">
+      <figure><div class="marco"><img src="arma_espada.jpg" alt="Espada bastarda gris, de hoja larga que se estrecha hacia la punta, guarda con espinas, puño negro anillado y pomo en punta de diamante"></div><figcaption><b>La espada.</b> Apareció encima de su cama, sin nota. Robert cree que la compró ella <em>(por defecto)</em></figcaption></figure>
+      <figure><div class="marco"><img src="arma_hacha.jpg" alt="Hacha corta de una sola pieza de acero gris, con filo curvo delante, un pico detrás y el mango forrado de madera tallada en espiga"></div><figcaption><b>El hacha.</b> De su padre: «Un Baratheon usa un arma de verdad»</figcaption></figure>
+      <figure><div class="marco claro"><img src="yelmo.jpg" alt="Celada de acero rojizo sin pulir, con un agujero redondo para el ojo y un remache dorado en la sien"></div><figcaption><b>El yelmo.</b> La pieza de prueba de un aprendiz. No hace juego con nada <em>(por defecto)</em></figcaption></figure>
+    </div>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Habilidades</div>
+    <table>
+      <tr><th>Área</th><th>Nivel (por defecto)</th></tr>
+      <tr><td>Fuerza y aguante</td><td>Excepcionales</td></tr>
+      <tr><td>Agilidad</td><td>Muy alta</td></tr>
+      <tr><td>Hacha</td><td>Muy alta</td></tr>
+      <tr><td>Espada bastarda</td><td>Alta, a una mano o a dos</td></tr>
+      <tr><td>Las dos a la vez</td><td>Alta. En la corte no lo hace nadie más</td></tr>
+      <tr><td>Justa</td><td>Lo justo. Robert prefiere la melé</td></tr>
+      <tr><td>Corte</td><td>Media</td></tr>
+      <tr><td>Combate a muerte</td><td>Ninguno. No ha matado a nadie</td></tr>
+    </table>
+  </section>
+  <section class="bloque">
+    <div class="bloque-titulo">Puntos de entrada</div>
+    <table class="opciones">
+      <tr><td>A</td><td>Hoy no hay rey (Desembarco del Rey, 298)</td></tr>
+      <tr><td>B</td><td>Déjate ganar (Invernalia, 298)</td></tr>
+      <tr><td>C</td><td>Dos pellejos (la cacería del rey, 298)</td></tr>
+      <tr><td>D</td><td>Si llega el día (la noche en que muere Robert, 298)</td></tr>
+      <tr><td>E</td><td>La Puerta del Lodazal (batalla del Aguasnegras, 299)</td></tr>
+      <tr><td>F</td><td>Los tres valientes (~293, con doce años)</td></tr>
+    </table>
+  </section>
+</main>
+<footer>Resumen visual de CANON_OPHELIA.md v1.0. Si hay diferencias, manda el canon.</footer>
+</body>
+</html>
