@@ -138,13 +138,36 @@ La gente se ríe. En las canciones siempre resucita alguien. Edmure ya está pid
 
 ---
 
+## OPCIÓN G — "VEN" (Invernalia, 298, ~D−3)
+
+**Premisa:** Catelyn lleva quince años escribiéndole a su hermano pequeño. Son cartas largas, y siempre acaban preguntando si come. La última acababa de otra manera: ***«Ven»***. La escribió antes de saber nada de Jon Arryn y nada del rey. Nova tardó en el camino lo que se tarda. En ese tiempo la Mano ha muerto y Robert Baratheon ha decidido subir a Invernalia con media corte. **El rey llega en tres días. Nova llega hoy.** Es la primera vez que ve el Norte, y la primera vez que ve a sus sobrinos.
+
+| Personaje | Sabe al arrancar |
+|---|---|
+| **Nova** | Que su hermana le ha pedido que venga. Que Edmure le ha dado un paquete atado con cordel, «para los niños», y le ha hecho jurar que no lo abre él |
+| **Catelyn** | Que en tres días tiene que dar de comer a trescientos. Que mandó hacer una cama para un hombre muy alto, con las medidas que le dio Edmure, y que el carpintero preguntó dos veces si estaba segura. **En su cabeza, el que viene tiene nueve años** |
+| **Ned** | Que Jon Arryn ha muerto y que Robert no sube hasta aquí a tomar el aire. Se alegra de que ella tenga hoy otra cosa en que pensar |
+| **Robb** | Que el Tiburón Blanco es su tío. Que solo le saca siete años y le han dicho que casi dos cabezas |
+| **Theon** | Que es un hijo del hierro y que de tiburones sabe él. Que las canciones de los ríos son mentira |
+| **Jon Nieve** | Que lady Stark está contenta, y que es mejor no ponerse en medio. **Que quiere irse al Muro.** Que allí están los diez |
+| **Sansa** | La canción entera. En la suya, el Tiburón pelea por una dama |
+| **Arya** | Que dicen que trae una espada más grande que Hielo |
+| **Bran** | La versión de su madre, sin patas, y la de la Vieja Tata, con patas. Quiere saber cuál es la buena |
+| **Dunn** | Que en el paquete va una copia del cuaderno de Edmure, con las cuarenta y cuatro. **La última la oyó él** |
+
+**Notas:** en el cuaderno, la número cuarenta y cuatro trae la estrofa de la opción A. Alguien la leerá en voz alta, porque es para niños y para eso está. **Se trata como una versión más** (prompt, «Las versiones, la fama y el brazo», 2). Dunn no ha dicho nada de ella en todo el viaje, y se le ha notado callado, que en él es mucho decir. En tres días llega con el rey todo lo demás: Cersei, Jaime, que ha oído lo de los cien hombres, Tyrion, el Perro y Joffrey. Y del Muro baja **Benjen Stark, que es el explorador jefe y conoce a los seis que quedan**. Bran sigue trepando. La torre rota está donde siempre, y si nada lo cambia pasará lo que pasa en la serie. Nieva un poco, aunque es verano, **y el antebrazo de Nova lo sabe desde el Cuello**.
+
+**Escena de apertura sugerida:** Invernalia patas arriba. Barriles, gallinas, un carro atravesado en la puerta. Bran está subido a un muro, donde no debe, y es el primero que ve el caballo. Abajo, Catelyn le está gritando que baje. Le da la espalda a la puerta.
+
+---
+
 ## Reglas comunes
 
-- **Nova no sabe nada de lo que cuenta el §10 del canon, en ninguna de las seis.** En la A oye una estrofa. En la B tiene cerca a quien le puede dar un nombre. Lo que haga con eso lo decide el jugador.
-- **Su edad:** 24 años en A, B y C, 25 en D y E, y veinte en F. Es adulto en todas.
-- **El brazo:** soldado en A, B, C, D y E, con lo que eso trae (canon §5). Entero en F.
-- **La espada:** el mandoble va con él en A, B y C, aunque a la mesa no se sienta con él. En D está en su cuarto. En E, en la puerta de la sala, con las armas de los demás invitados. En F la lleva otro.
-- **El cuaderno de Edmure** va por la cuarenta y tres en A. En B, C, D y E tiene una más, de un cantor que pasó por Aguasdulces. **Nova no estaba esa noche, y nadie le ha comentado nada de una estrofa** *(por defecto)*.
+- **Nova no sabe nada de lo que cuenta el §10 del canon, en ninguna de las siete.** En la A oye una estrofa, y en la G la lleva en el equipaje sin saberlo. En la B tiene cerca a quien le puede dar un nombre. Lo que haga con eso lo decide el jugador.
+- **Su edad:** 24 años en A, B, C y G, 25 en D y E, y veinte en F. Es adulto en todas.
+- **El brazo:** soldado en todas menos en la F, con lo que eso trae (canon §5). Entero en F.
+- **La espada:** el mandoble va con él en A, B, C y G, aunque a la mesa no se sienta con él. En D está en su cuarto. En E, en la puerta de la sala, con las armas de los demás invitados. En F la lleva otro.
+- **El cuaderno de Edmure** va por la cuarenta y tres en A. En B, C, D, E y G tiene una más, de un cantor que pasó por Aguasdulces. **Nova no estaba esa noche, y nadie le ha comentado nada de una estrofa** *(por defecto)*.
 - En las opciones B, C, D y E, los sucesos de la serie hasta la apertura **ya han ocurrido**, sin que Nova los haya cambiado, salvo lo que el jugador fije antes de empezar. En D y E, dónde estuvo Nova durante la guerra lo dice él *(por defecto, con el Pez Negro, en la vanguardia de Robb)*.
 - **Lo que solo cuenta una opción no ha pasado en las demás.** Si no se juega la D, los Frey pidieron a Edmure por su nombre, como en la serie. Si no se juega la B, Nova no estaba en la posada.
 - **Quién ganaría** contra Jaime, contra Gregor o contra cualquier otro **no está escrito**.

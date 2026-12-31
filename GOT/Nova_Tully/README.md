@@ -7,7 +7,7 @@ Partida propia de **ser Nova Tully**, único personaje jugador.
 ## Orden de carga para la IA
 1. `PROMPT_MAESTRO_NOVA.md`: las reglas del simulador, la Declaración de Control del PJ y cómo se juegan las versiones, la fama y el brazo.
 2. `CANON_NOVA.md`: cronología, ficha, lo que se sabe de Remanso, las versiones, cómo pelea, relaciones, quién sabe qué y verdades ocultas. Encaja con el canon de la serie.
-3. `PUNTO_DE_ENTRADA_NOVA.md`: elegir la opción A (la cuarenta y cuatro, una canción en Aguasdulces), la B (ponte derecho, la posada donde Catelyn detiene a Tyrion), la C (diez hombres, los saqueos de Gregor), la D (da igual cuál, la boda que piden los Frey), la E (voy a buscar un árbol, la Boda Roja) o la F (Remanso, 294, con veinte años y los dos brazos enteros).
+3. `PUNTO_DE_ENTRADA_NOVA.md`: elegir la opción A (la cuarenta y cuatro, una canción en Aguasdulces), la B (ponte derecho, la posada donde Catelyn detiene a Tyrion), la C (diez hombres, los saqueos de Gregor), la D (da igual cuál, la boda que piden los Frey), la E (voy a buscar un árbol, la Boda Roja), la F (Remanso, 294, con veinte años y los dos brazos enteros) o la G (ven, Catelyn lo invita a Invernalia y llega tres días antes que el rey).
 
 ## Material de apoyo
 - `referencia_nova.jpg`: Nova sin armadura, Nova con ella, el escudo de su casa y su emblema. Los nombres y los rótulos no existen en la partida.
