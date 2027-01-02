@@ -10,6 +10,8 @@
   · en .escala, poner class="si" en su peldaño y cambiar el aria-label
   · sustituir el .hueco por <img class="retrato" src="referencia_<pj>.webp" alt="descripción">
   · <span class="tachado"> tapa lo que el PJ no sabe. No escribir debajo lo que se tapa: se puede copiar
+  · si las piezas del baúl tienen imagen, sacar el baúl de .doble a su propia <section> y usar
+    <div class="piezas"><figure><img src="…" alt="…"><figcaption><b>Nombre</b>Qué es</figcaption></figure></div>
   · si no lleva bomba, quitar la clase "puesta" del .bomba y cambiar el texto
 -->
 <style>
@@ -66,6 +68,11 @@
   .celda { background:repeating-linear-gradient(90deg,transparent 0 2.1rem,rgba(255,255,255,.045) 2.1rem 2.35rem),var(--fondo2); }
   .bomba { display:flex; align-items:center; gap:.7rem; margin-top:1.1rem; padding-top:.9rem; border-top:1px solid var(--linea); font-size:.95rem; }
   .bomba i { flex:none; width:.8rem; height:.8rem; border-radius:50%; background:var(--gris); }
+  .piezas { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:.9rem; }
+  .piezas figure { background:var(--fondo2); border:1px solid var(--linea); }
+  .piezas img { display:block; width:100%; aspect-ratio:1; object-fit:cover; }
+  .piezas figcaption { padding:.7rem .8rem .8rem; font-size:.92rem; line-height:1.45; color:var(--gris); }
+  .piezas figcaption b { display:block; color:var(--claro); font-weight:600; }
   .bomba.puesta i { background:#ff3b30; box-shadow:0 0 0 4px rgba(255,59,48,.22); }
 
   footer { border-top:1px solid var(--linea); color:var(--gris); font-size:.88rem; text-align:center; padding:1.4rem 1rem 2.4rem; }

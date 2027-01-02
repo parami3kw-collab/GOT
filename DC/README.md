@@ -24,7 +24,7 @@ El canon es el del cine de Zack Snyder, con el **Escuadrón Suicida** en el cent
 
 | Carpeta | Personaje | Contenido |
 |---|---|---|
-| *(todavía ninguna)* | | |
+| [`Tsugumi_Kurogane/`](Tsugumi_Kurogane/) | Tsugumi Kurogane (guardaespaldas y sicaria de la yakuza, con cadenas que le salen de los brazos; la mandó a Belle Reve Katana, y Waller no tiene con qué obligarla) | Canon, puntos de entrada A–D, ficha, referencia, armas y fundas |
 
 ## En qué se diferencia de los otros universos
 
